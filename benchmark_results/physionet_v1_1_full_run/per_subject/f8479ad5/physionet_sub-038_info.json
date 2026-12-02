@@ -1,0 +1,31 @@
+{
+  "dataset": "physionet",
+  "subject": 38,
+  "cache_file": "physionet_repaired_sub-038",
+  "cache_sha256": "fdadc9eef985c081b97eb647e9eb9fc4897ed20a38096ec5eeea13390a1cb718",
+  "n_trials": 45,
+  "n_sessions": 1,
+  "sfreq": 160.0,
+  "label_lag1_autocorr": -0.6218743352054219,
+  "runs_test_p_min": 0.014452214452214455,
+  "runs_test_p_min_adj": 0.04273306243241204,
+  "class_balance_per_run": [
+    0.4666666666666667,
+    0.4666666666666667,
+    0.5333333333333333
+  ],
+  "trials_per_run": [
+    15,
+    15,
+    15
+  ],
+  "run_decode_acc": 1.0,
+  "run_decode_chance": 0.3333333333333333,
+  "run_decode_null_mean": 0.315,
+  "run_decode_p": 0.0196078431372549,
+  "dep_lag1": 0.28132788974035833,
+  "dep_lag2": 0.11628608752473235,
+  "dep_lag3": 0.15132488359853455,
+  "dep_lag4": 0.10009482190924275,
+  "dep_lag5": 0.029289365962552855
+}

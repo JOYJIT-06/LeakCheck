@@ -1,42 +1,43 @@
-# LeakCheck
+# LeakCheck (v1.1)
 
-A reproducible benchmarking and audit framework for evaluating validation designs and detecting data leakage in electroencephalography (EEG) decoding pipelines.
+A reproducible benchmarking and audit toolkit for detecting data leakage and evaluating cross-validation integrity in electroencephalography (EEG) brain-computer interfaces.
 
 ---
 
-## 1. Project Overview
+## What LeakCheck Investigates
 
-**LeakCheck** (`src/emi/`) is an open-source benchmarking and auditing toolkit designed to evaluate how cross-validation strategies and data-processing boundaries impact motor-imagery EEG decoding performance. It provides leak-free, run-held-out validation baselines alongside controlled contamination models to empirically quantify and expose methodological validation bias.
+In machine learning workflows for EEG decoding, two distinct phenomena are often conflated under the label of validation bias:
 
-## 2. What LeakCheck Does
+1. **Supervised Feature Extraction Leakage**: Fitting supervised spatial filters such as Common Spatial Patterns (CSP) across an entire dataset before cross-validation splitting. This leaks held-out trial labels directly into the feature space, producing artificial accuracy inflation.
+2. **Partitioning in Non-Stationary Recordings**: Choosing between run-held-out validation (holding out independent recording blocks) and random trial shuffling across pooled runs. Because sensor impedance drifts, cognitive fatigue, and spatial non-stationarities evolve across recording blocks, randomly pooling trials alters the operational generalization target, introducing systematic performance discrepancies.
 
-LeakCheck enables researchers and practitioners to audit EEG machine learning workflows for subtle information leakage. It systematically separates cross-validation partitioning structure (inter-run transfer vs. trial-level random splitting) from true supervised data contamination (fitting filters or transformers using test labels). By executing strictly nested, fold-isolated pipelines, LeakCheck establishes reliable, reproducible baselines for brain-computer interface (BCI) evaluation.
+LeakCheck provides an auditing framework to dissociate supervised filter contamination from cross-validation partitioning effects.
 
-## 3. Scientific Problem Investigated
+---
 
-In EEG classification and BCI literature, two distinct methodological issues are frequently conflated under the broad term *"data leakage"*:
+## Validation Schemes Evaluated
 
-1. **Supervised Feature Extraction Contamination**: Fitting supervised filters (such as Common Spatial Patterns, CSP) across the entire dataset—including test trials and class labels—prior to cross-validation splitting. This leaks held-out label information directly into the feature space, creating severe artificial accuracy inflation.
-2. **Validation Partitioning & Run-Independence**: Choosing between run-held-out cross-validation (holding out complete recording blocks) and trial-level random cross-validation across pooled runs. In the presence of inter-run non-stationarities, sensor impedance changes, or temporal autocorrelation, random pooling alters the operational generalization target, often producing performance discrepancies that are mistakenly attributed to label leakage.
+LeakCheck benchmarks four cross-validation schemes on multi-run motor imagery datasets:
 
-LeakCheck dissociates these phenomena experimentally, providing an empirical standard to distinguish true supervised contamination from cross-validation partitioning effects.
+* **`D3_loro` (Leave-One-Run-Out)**: The operational reference. Completely isolates physical recording blocks (such as Runs 4, 8, and 12 in the PhysioNet motor imagery protocol), testing the model on independent runs recorded at later time points.
+* **`D1s_size_matched` (Size- and Class-Matched Random Partition)**: 20-repeat random trial partition that pools all runs but constrains every fold to match the exact training and testing sample counts and class balance of `D3_loro`. This isolates partitioning structure from training set size effects.
+* **`D1m_matched_k` (Matched-$k$ Random Partition)**: 5-repeat 3-fold stratified random trial split across pooled runs, matching the fold count ($k=3$) of Leave-One-Run-Out.
+* **`P1_csp_on_all` (Supervised Contamination Positive Control)**: Supervised CSP filters fitted globally across all runs and labels prior to cross-validation splitting. This establishes an empirical ceiling for leakage-induced performance inflation.
 
-## 4. Main Features of Current Implemented Version
+---
 
-* **Run-Held-Out Operational Reference (`D3_loro`)**: 3-fold Leave-One-Run-Out cross-validation holding out complete physical recording blocks (Runs 4, 8, and 12).
-* **Matched-$k$ Random Partitioning (`D1m_matched_k`)**: 5-repeat 3-fold stratified random trial splitting across pooled runs with matched fold count ($k=3$).
-* **Size- and Class-Matched Random Partitioning (`D1s_size_matched`)**: 20-repeat random trial splitting strictly constrained to match the exact per-fold train/test sample sizes and class distributions of `D3_loro`.
-* **Supervised Contamination Positive Control (`P1_csp_on_all`)**: Supervised OAS-CSP fitted on all trials and labels prior to splitting, establishing an empirical upper bound on leakage-induced inflation.
-* **Pratt-Wilcoxon Signed-Rank Tests**: Exact non-parametric paired hypothesis testing handling zero differences via the Pratt method, with Holm-Bonferroni family-wise error rate adjustment.
-* **Fold-Isolated Preprocessors**: Preprocessing operations (channel interpolation, montage referencing, and spatial filtering) fitted strictly within training folds to eliminate test-set information bleed.
-* **Run-Independent FIR Filtering**: Continuous zero-phase bandpass filtering executed independently within each physical recording run, eliminating cross-run boundary convolution artifacts.
+## Benchmark Findings on the PhysioNet Cohort
 
-## 5. Supported Datasets & Implemented Methods
+Evaluated across an audited cohort of 105 participants from the PhysioNet Motor Movement/Imagery Database (4,663 evaluated trials):
 
-* **Dataset**: [PhysioNet EEG Motor Movement/Imagery Database](https://physionet.org/content/eegmmidb/1.0.0/) (`EEGMMIDB`; 64 channels, 160 Hz). Evaluates 2-class motor imagery (left hand vs. right hand, Runs 4, 8, and 12) across $N = 105$ eligible participants retained following technical screening.
-* **Decoders & Pipelines**: Common Spatial Patterns (CSP) with Optimal Analytical Shrinkage (OAS) covariance regularization, paired with regularized Linear Discriminant Analysis (LDA) using Ledoit-Wolf shrinkage.
+* **Severe Optimistic Inflation from Supervised Leakage ($P_1$)**: Fitting CSP globally inflates decoding accuracy by **+22.34 percentage points** ($59.63\%$ to $81.97\%$), with a Hodges-Lehmann location shift of **+22.22 percentage points** ($p = 1.51 \times 10^{-18}$, paired Cohen's $d_z = +1.588$).
+* **Paradoxical Deflation from Random Trial Splitting ($D_{1s}$)**: Conventional random trial shuffling does not inflate performance. In within-subject run-structured motor imagery, random pooling causes systematic performance deflation of **-5.34 percentage points**, with a Hodges-Lehmann shift of **-5.65 percentage points** ($p = 3.40 \times 10^{-8}$, paired Cohen's $d_z = -0.620$). Randomly shuffling trials scatters inter-run non-stationarities across folds, corrupting covariance estimation.
+* **Failure of Equivalence**: Two One-Sided Tests (TOST) against practical equivalence bounds of $\pm 2.0$ percentage points decisively reject equivalence ($p_{\text{TOST}} = 0.99993$). Random splitting is not an interchangeable substitute for run-held-out evaluation.
+* **Null Model Benchmark**: Across an authentic 100-repetition null model benchmark (84,000 decoding runs), Leave-One-Run-Out validation controls false positive rates at **2.07%** under label permutation and **2.39%** under circular time-shifting. In contrast, leaky pipelines flag spurious signals in **84.57%** of null runs.
 
-## 6. Installation Instructions
+---
+
+## Installation
 
 LeakCheck requires **Python >= 3.10**.
 
@@ -45,107 +46,75 @@ Clone the repository and install in editable mode:
 ```bash
 git clone https://github.com/JOYJIT-06/LeakCheck.git
 cd LeakCheck
+git checkout research/v1.1-final-audit
 python -m pip install -e .
 ```
 
-To install testing and development dependencies:
+To install development and testing dependencies:
 
 ```bash
 python -m pip install -e ".[dev]"
 ```
 
-## 7. Running Examples
+Or install dependencies directly from `requirements.txt`:
 
-### Quickstart Demonstration
+```bash
+python -m pip install -r requirements.txt
+```
 
-Run a self-contained demonstration on synthetic 3-run motor imagery data (no dataset downloads required):
+---
+
+## Quickstart Demonstration
+
+Run a self-contained demonstration on synthetic 3-run motor imagery data with zero dataset downloads required:
 
 ```bash
 python scripts/quickstart_demo.py
 ```
 
-### Benchmark Command-Line Interface
+This generates synthetic multi-channel EEG signals across three recording runs, applies fold-isolated preprocessing, and compares `D3_loro`, `D1s_size_matched`, and `P1_csp_on_all` across both Shrinkage CSP-LDA and Riemannian Tangent Space Logistic Regression.
 
-Inspect all available CLI options:
+---
 
-```bash
-python scripts/run_benchmark.py --help
-```
+## Running the Benchmark Runner
 
-Run the benchmark runner across participants on PhysioNet EEGMMIDB:
+Execute the benchmark runner across participants from the PhysioNet EEGMMIDB dataset:
 
 ```bash
 python scripts/run_benchmark.py --dataset physionet --subjects 1-109 --designs D3_loro,D1s_size_matched,D1m_matched_k,P1_csp_on_all
 ```
 
-### Statistical Verification
-
-Recalculate summary statistics and hypothesis tests directly from participant result tables:
+To regenerate publication figures and statistical tables from existing benchmark outputs:
 
 ```bash
-python recalculate_all_stats.py
+python scripts/generate_repaired_figures.py --results-dir benchmark_results/physionet_v1_1_final100
+python scripts/generate_tables.py --results-dir benchmark_results/physionet_v1_1_final100
 ```
 
-## 8. How to Run Tests
+---
 
-Execute the comprehensive test suite with `pytest`:
+## Running Tests
+
+Execute the full automated test suite (261 unit, integration, and statistical regression tests):
 
 ```bash
 pytest tests/ -v
 ```
 
-For quiet execution:
+To run the adversarial numerical parity audit validating all statistical summaries against authoritative benchmark records:
 
 ```bash
-pytest tests/ -q
+python scripts/adversarial_numerical_parity_audit.py
 ```
 
-## 9. Explanation of the Output
+To run the automated scientific validation suite across all five publication integrity pillars:
 
-Benchmark executions generate standardized, machine-readable artifacts in `benchmark_results/`:
-
-* **`inflation_by_subject.csv`**: Participant-level metrics containing reference accuracy (`acc_ref`, `D3_loro`), comparison accuracy (`acc_leaky`), and paired differences ($\Delta = \text{acc}_{\text{leaky}} - \text{acc}_{\text{ref}}$).
-* **`inflation_table.csv`**: Cohort summary table reporting sample sizes, mean $\Delta$, median $\Delta$, Hodges–Lehmann location estimates ($\hat{\theta}_{\text{HL}}$), 95% BCa bootstrap confidence intervals, Pratt-Wilcoxon test statistics, and Holm-adjusted $p$-values.
-* **`excluded_or_failed_subjects.csv`**: Operational audit trail recording participants excluded by predefined data-quality or trial-count criteria (S044, S069, S086, S091).
-* **`tables/` and `figures/`**: Publication-ready LaTeX tables and vector figures (PDF, PNG, SVG) illustrating paired accuracy scatters, effect-size distributions, and rank spectra.
-
-## 10. Minimal Repository Structure
-
-```text
-LeakCheck/
-├── src/emi/            # Core library (preprocessing, splitters, decoders, statistics)
-├── scripts/            # Benchmark runner, quickstart demo, and figure/table generators
-├── tests/              # Comprehensive unit, integration, and statistical regression tests
-├── benchmark_results/  # Benchmark results, participant metrics, and frozen baselines
-├── figures/            # Publication figures (.pdf, .png, .svg)
-├── tables/             # Publication summary tables (.tex, .csv)
-├── docs/               # Detailed documentation, audit logs, and technical reports
-├── pyproject.toml      # Project packaging and dependency configuration
-└── LICENSE             # Apache License 2.0
+```bash
+python scripts/validate_publication_outputs.py --results-dir benchmark_results/physionet_v1_1_final100 --figures-dir figure_repair_v1 --tables-dir figure_repair_v1/tables
 ```
 
-## 11. Important Limitations & Scientific Cautions
+---
 
-1. **Single-Dataset Scope**: Current empirical findings are established on the PhysioNet EEGMMIDB corpus. Results regarding partitioning effects should not be generalized to all EEG paradigms without empirical validation.
-2. **Positive Control Nature of P1**: The global CSP condition (`P1_csp_on_all`) is a deliberate positive control designed to quantify the ceiling effect of supervised test-label contamination; it does not represent recommended modeling practice.
-3. **Operational Reference**: Leave-one-run-out (`D3_loro`) serves as the run-held-out operational benchmark in this study, not as an absolute ground truth of longitudinal real-world deployment performance.
-4. **Direction of Random-Split Bias**: In PhysioNet EEGMMIDB, trial-level random splitting produced lower accuracy estimates than run-held-out validation due to cross-run non-stationarities. Random trial splitting does not universally inflate decoding accuracy.
-
-## 12. Citation & License
+## License
 
 This project is licensed under the [Apache License 2.0](LICENSE).
-
-If you use LeakCheck in your research, please cite:
-
-```bibtex
-@article{leakcheck2026,
-  title={LeakCheck: A Framework for Evaluating Validation Strategies and Supervised Contamination in EEG Decoding},
-  author={LeakCheck Contributors},
-  journal={arXiv preprint},
-  year={2026}
-}
-```
-
-When using the PhysioNet EEGMMIDB dataset, please cite:
-* Schalk, G., et al. (2004). BCI2000: a general-purpose brain-computer interface system. *IEEE TBME*, 51(6), 1034–1043.
-* Goldberger, A. L., et al. (2000). PhysioBank, PhysioToolkit, and PhysioNet. *Circulation*, 101(23), e215–e220.

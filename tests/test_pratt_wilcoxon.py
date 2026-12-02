@@ -150,3 +150,89 @@ def test_wilcoxon_pratt_large_z_numerical_stability():
     assert np.isclose(adj_p[0], p * 3.0, rtol=1e-12), "Holm step-down multiplier 3 failed on smallest p"
     assert adj_p[0] < adj_p[2] < adj_p[1], "Holm monotonicity violated"
 
+
+def test_empirical_four_contrasts_v1_1_pratt_reconciliation():
+    """Verify exact Pratt Wilcoxon statistics and Holm corrections across all 4 empirical contrasts.
+    
+    Loads authoritative participant-level results from benchmark_results/physionet_v1_1/inflation_by_subject.csv (N=105)
+    and verifies zero-tie handling (t0), rank sums (W+, W-, W0, T), Pratt expectation (mu), variance, Z-score,
+    p-value, primary 3-contrast Holm correction, and expanded 4-contrast Holm correction.
+    """
+    import os
+    import pandas as pd
+    from emi.leakstats import wilcoxon_pratt, holm, rank_biserial, cohens_dz, hodges_lehmann
+
+    csv_path = os.path.join(os.path.dirname(__file__), "..", "benchmark_results", "physionet_v1_1", "inflation_by_subject.csv")
+    if not os.path.exists(csv_path):
+        pytest.skip("Authoritative benchmark_results/physionet_v1_1/inflation_by_subject.csv not found")
+
+    df = pd.read_csv(csv_path)
+    piv_leak = df.pivot(index="subject", columns="design", values="acc_leaky")
+    piv_ref = df.pivot(index="subject", columns="design", values="acc_ref")
+
+    d_p1_d3 = df[df["design"] == "P1_csp_on_all"].sort_values("subject")["delta_pp"].values
+    d_d1m_d1s = ((piv_leak["D1m_matched_k"] - piv_leak["D1s_size_matched"]) * 100.0).values
+    d_d1m_d3 = df[df["design"] == "D1m_matched_k"].sort_values("subject")["delta_pp"].values
+    d_d1s_d3 = df[df["design"] == "D1s_size_matched"].sort_values("subject")["delta_pp"].values
+
+    # 1. P1 - D3 Contrast (Supervised Global CSP Contamination vs Clean LORO)
+    w_p1, z_p1, p_p1 = wilcoxon_pratt(d_p1_d3)
+    assert len(d_p1_d3) == 105
+    assert np.isclose(w_p1, 31.0), f"Expected T=31.0, got {w_p1}"
+    assert np.isclose(z_p1, 8.779410, atol=1e-5), f"Expected Z=+8.779410, got {z_p1}"
+    assert np.isclose(p_p1, 1.643342e-18, rtol=1e-5), f"Expected p=1.643342e-18, got {p_p1}"
+
+    # Verify underlying Pratt components for P1 - D3
+    abs_p1 = np.abs(d_p1_d3)
+    ranks_p1 = stats.rankdata(abs_p1)
+    zero_p1 = np.abs(d_p1_d3) <= 1e-9
+    pos_p1 = d_p1_d3 > 1e-9
+    neg_p1 = d_p1_d3 < -1e-9
+    assert np.sum(zero_p1) == 4, "Expected exactly 4 zero differences"
+    assert np.sum(pos_p1) == 99, "Expected exactly 99 positive shifts"
+    assert np.sum(neg_p1) == 2, "Expected exactly 2 negative shifts"
+    w_plus_p1 = np.sum(ranks_p1[pos_p1])
+    w_minus_p1 = np.sum(ranks_p1[neg_p1])
+    w_zero_p1 = np.sum(ranks_p1[zero_p1])
+    assert np.isclose(w_plus_p1, 5524.0), f"Expected W+=5524.0, got {w_plus_p1}"
+    assert np.isclose(w_minus_p1, 31.0), f"Expected W-=31.0, got {w_minus_p1}"
+    assert np.isclose(w_zero_p1, 10.0), f"Expected W0=10.0, got {w_zero_p1}"
+    assert np.isclose(w_plus_p1 + w_minus_p1 + w_zero_p1, 5565.0)
+
+    # 2. D1m - D1s Contrast (Partition Confound)
+    w_m_s, z_m_s, p_m_s = wilcoxon_pratt(d_d1m_d1s)
+    assert len(d_d1m_d1s) == 105
+    assert np.isclose(w_m_s, 685.0), f"Expected T=685.0, got {w_m_s}"
+    assert np.isclose(z_m_s, -6.702180, atol=1e-5), f"Expected Z=-6.702180, got {z_m_s}"
+    assert np.isclose(p_m_s, 2.053323e-11, rtol=1e-5), f"Expected p=2.053323e-11, got {p_m_s}"
+
+    # 3. D1m - D3 Contrast (Gross Random Split Bias)
+    w_m_3, z_m_3, p_m_3 = wilcoxon_pratt(d_d1m_d3)
+    assert len(d_d1m_d3) == 105
+    assert np.isclose(w_m_3, 705.5), f"Expected T=705.5, got {w_m_3}"
+    assert np.isclose(z_m_3, -6.628780, atol=1e-5), f"Expected Z=-6.628780, got {z_m_3}"
+    assert np.isclose(p_m_3, 3.384724e-11, rtol=1e-5), f"Expected p=3.384724e-11, got {p_m_3}"
+
+    # 4. D1s - D3 Contrast (Size-Matched Headline Net Random Bias)
+    w_s_3, z_s_3, p_s_3 = wilcoxon_pratt(d_d1s_d3)
+    assert len(d_d1s_d3) == 105
+    assert np.isclose(w_s_3, 1191.0), f"Expected T=1191.0, got {w_s_3}"
+    assert np.isclose(z_s_3, -5.086138, atol=1e-5), f"Expected Z=-5.086138, got {z_s_3}"
+    assert np.isclose(p_s_3, 3.654291e-07, rtol=1e-5), f"Expected p=3.654291e-07, got {p_s_3}"
+
+    # 5. Primary 3-Contrast Holm Step-Down Adjustment
+    p_primary = [p_p1, p_m_3, p_s_3]
+    adj_primary = holm(p_primary)
+    assert np.isclose(adj_primary[0], p_p1 * 3.0, rtol=1e-5)
+    assert np.isclose(adj_primary[1], p_m_3 * 2.0, rtol=1e-5)
+    assert np.isclose(adj_primary[2], p_s_3 * 1.0, rtol=1e-5)
+
+    # 6. Expanded 4-Contrast Holm Step-Down Adjustment
+    p_expanded = [p_p1, p_m_s, p_m_3, p_s_3]
+    adj_expanded = holm(p_expanded)
+    assert np.isclose(adj_expanded[0], p_p1 * 4.0, rtol=1e-5)
+    assert np.isclose(adj_expanded[1], p_m_s * 3.0, rtol=1e-5)
+    assert np.isclose(adj_expanded[2], p_m_3 * 2.0, rtol=1e-5)
+    assert np.isclose(adj_expanded[3], p_s_3 * 1.0, rtol=1e-5)
+
+

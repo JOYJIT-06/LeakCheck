@@ -1,0 +1,129 @@
+{
+  "validation_status": "PASSED",
+  "results_dir": "D:\\my lab\\LeakCheck_remote\\benchmark_results\\physionet_v1_1_final100",
+  "figures_dir": "D:\\my lab\\LeakCheck_remote\\figure_repair_v1",
+  "tables_dir": "D:\\my lab\\LeakCheck_remote\\figure_repair_v1\\tables",
+  "pillars": {
+    "data_integrity": {
+      "passed": true,
+      "checks": [
+        {
+          "name": "Benchmark Provenance Settings",
+          "status": "PASS",
+          "passed": true,
+          "details": "Seed=42, N_null=100, Designs=D1m_matched_k,D1s_size_matched,D3_loro,P1_csp_on_all"
+        },
+        {
+          "name": "Benchmark Completion Summary",
+          "status": "PASS",
+          "passed": true,
+          "details": "Hash=c58b8360, Finished=105, Compute Seconds=2316.77s"
+        },
+        {
+          "name": "Cohort Accounting Reconciliation",
+          "status": "PASS",
+          "passed": true,
+          "details": "109 requested -> 3 Stage 1 QC exclusions (S044, S069, S091) -> 1 Stage 2 exclusion (S086) -> 105 analyzed (96.33% retention)"
+        },
+        {
+          "name": "Line 95 Error Refutation",
+          "status": "PASS",
+          "passed": true,
+          "details": "S088, S092, S100 (128 Hz) and S104 (160 Hz) verified 100% present and evaluated"
+        }
+      ]
+    },
+    "statistical_integrity": {
+      "passed": true,
+      "checks": [
+        {
+          "name": "D1s vs D3 Recomputation",
+          "status": "PASS",
+          "passed": true,
+          "details": "Mean=-5.34 pp, HL=-5.65 pp, Pratt W=1055.5, p=3.40e-08, dz=-0.620, TOST p=0.99993"
+        },
+        {
+          "name": "D1m vs D3 Recomputation",
+          "status": "PASS",
+          "passed": true,
+          "details": "Mean=-5.55 pp, HL=-5.78 pp, Pratt W=1032.0, p=2.34e-08, dz=-0.629, TOST p=0.99996"
+        },
+        {
+          "name": "P1 vs D3 Positive Control Recomputation",
+          "status": "PASS",
+          "passed": true,
+          "details": "Mean=+22.34 pp, HL=+22.22 pp, Pratt W=32.5, p=1.51e-18, dz=+1.588"
+        },
+        {
+          "name": "D1m vs D1s Confound Evaluation",
+          "status": "PASS",
+          "passed": true,
+          "details": "Mean=-0.21 pp, HL=-0.20 pp, Pratt W=2551.5, p=0.464"
+        },
+        {
+          "name": "Null-100 FPR & Leak Detection Rates",
+          "status": "PASS",
+          "passed": true,
+          "details": "D3 Perm FPR=2.07%, D3 Shift FPR=2.39%, P1 Perm LDR=84.57%, P1 Shift LDR=86.08%"
+        }
+      ]
+    },
+    "figure_integrity": {
+      "passed": true,
+      "checks": [
+        {
+          "name": "7 Main Manuscript Figures Verification",
+          "status": "PASS",
+          "passed": true,
+          "details": "All 7 primary figures present across PNG (300 DPI), vector PDF, and SVG (21 assets)"
+        },
+        {
+          "name": "6 Supplementary Figures Suite Verification",
+          "status": "PASS",
+          "passed": true,
+          "details": "All 6 audited supplementary figures present across PNG (300 DPI), vector PDF, and SVG (18 assets)"
+        },
+        {
+          "name": "Decommissioned Radar Removal",
+          "status": "PASS",
+          "passed": true,
+          "details": "Figure 16 subjective radar chart successfully excluded from publication folders"
+        }
+      ]
+    },
+    "table_integrity": {
+      "passed": true,
+      "checks": [
+        {
+          "name": "18 Publication Tables Existence & Row Count",
+          "status": "PASS",
+          "passed": true,
+          "details": "All 18 tables verified present in CSV, MD, and TeX with expected row dimensions"
+        },
+        {
+          "name": "Cross-Table Numerical Parity",
+          "status": "PASS",
+          "passed": true,
+          "details": "P1 HL shift (+22.22 pp) and D1s HL shift (-5.65 pp) identical across Tables 2, 7, and 8"
+        },
+        {
+          "name": "Table 12 100-Null Metric Grounding",
+          "status": "PASS",
+          "passed": true,
+          "details": "D3 False Positive Rates verified: Permutation=2.07%, Circular Shift=2.39%"
+        }
+      ]
+    },
+    "regression_testing": {
+      "passed": true,
+      "checks": [
+        {
+          "name": "Pytest Test Suite Execution",
+          "status": "PASS",
+          "passed": true,
+          "details": "Exit Code 0: 261 passed in 52.96s"
+        }
+      ]
+    }
+  }
+}

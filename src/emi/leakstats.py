@@ -71,7 +71,24 @@ def holm(pvals):
 
 
 def tost_paired(d, margin, alpha=0.05):
-    """Two one-sided t tests for equivalence of the mean paired difference to zero within +-margin."""
+    """Two one-sided t tests for equivalence of the mean paired difference to zero within +-margin.
+
+    Evaluates:
+      H01: mean <= -margin  vs.  H11: mean > -margin
+      H02: mean >= +margin  vs.  H12: mean < +margin
+    The overall TOST p-value is max(p_lower, p_upper).
+
+    Biostatistical Interpretation Note:
+      A nonsignificant TOST (p >= alpha) indicates a failure to reject the null hypothesis of
+      non-equivalence (|mean| >= margin); it does not alone establish non-equivalence.
+      Substantive practical non-equivalence is demonstrated when three conditions are met:
+        1. TOST fails to reject non-equivalence (p >= alpha).
+        2. Paired difference test rejects the null hypothesis of zero difference (p < alpha).
+        3. The paired confidence interval (e.g. 95% BCa CI) falls strictly outside the
+           prespecified practical equivalence margin [-margin, +margin].
+      Avoid unsupported clinical terminology (e.g. 'clinical non-inferiority'); use 'practical
+      equivalence' or 'substantive methodological equivalence'.
+    """
     d = np.asarray(d, float)
     n = len(d)
     if n < 3 or d.std(ddof=1) == 0:
@@ -93,7 +110,15 @@ def wilcoxon_pratt(d, zero_tol=1e-9):
     
     Zeros (|d| <= zero_tol) receive absolute ranks but are excluded from the positive rank sum.
     The tie correction strictly excludes zero ties to avoid double-subtraction.
-    Returns (w_stat, z_stat, p_value).
+
+    Returns:
+      (w_stat, z_stat, p_value)
+      where:
+        w_stat: The test statistic T = min(W+, W-), representing the smaller signed-rank sum.
+        z_stat: Standardized Z-score with continuity correction:
+                Z = ((W+ - mu) - 0.5 * sign(W+ - mu)) / sd
+                where mu = (N*(N+1) - t0*(t0+1)) / 4.0.
+        p_value: Two-tailed asymptotic p-value: 2.0 * norm.sf(|Z|).
     """
     d = np.asarray(d, float)
     d = d[np.isfinite(d)]

@@ -43,6 +43,7 @@ from matplotlib.lines import Line2D
 BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 BENCHMARK_DIR = os.path.join(BASE_DIR, "benchmark_results", "physionet_v1_1")
 FIGURES_DIR = os.path.join(BASE_DIR, "figures")
+FIGURES_V11_DIR = os.path.join(BASE_DIR, "figures", "v1.1")
 EVIDENCE_DIR = os.path.join(BASE_DIR, "evidence")
 
 
@@ -78,8 +79,9 @@ BG_TINT = "#f8f9fa"
 
 
 def save_multiformat(fig, base_filename, title):
-    """Save figure in PNG (300 DPI), PDF, and SVG formats."""
+    """Save figure in PNG (300 DPI), PDF, and SVG formats across figures/ and figures/v1.1/."""
     os.makedirs(FIGURES_DIR, exist_ok=True)
+    os.makedirs(FIGURES_V11_DIR, exist_ok=True)
     formats = ["png", "pdf", "svg"]
     saved_paths = []
     for fmt in formats:
@@ -91,6 +93,12 @@ def save_multiformat(fig, base_filename, title):
         short_id = base_filename.split("_")[0]
         short_path = os.path.join(FIGURES_DIR, f"{short_id}.{fmt}")
         fig.savefig(short_path, format=fmt, dpi=300, bbox_inches="tight")
+
+        # Save into figures/v1.1/
+        v11_filepath = os.path.join(FIGURES_V11_DIR, f"{base_filename}.{fmt}")
+        fig.savefig(v11_filepath, format=fmt, dpi=300, bbox_inches="tight")
+        v11_short_path = os.path.join(FIGURES_V11_DIR, f"{short_id}.{fmt}")
+        fig.savefig(v11_short_path, format=fmt, dpi=300, bbox_inches="tight")
 
     print(f"Generated {base_filename}: PNG, PDF, SVG at 300 DPI")
     return saved_paths

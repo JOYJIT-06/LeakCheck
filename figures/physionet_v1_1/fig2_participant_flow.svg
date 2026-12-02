@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-15T05:04:11.924794</dc:date>
+    <dc:date>2026-11-22T18:29:55.419623</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 187.053312 40.177672 187.053312 46.540591
 L 187.053312 95.747166 
 Q 187.053312 102.110085 196.292352 102.110085 
 z
-" clip-path="url(#p195a724229)" style="fill: #1f4e79; opacity: 0.95"/>
+" clip-path="url(#pa45b3e20b0)" style="fill: #1f4e79; opacity: 0.95"/>
    </g>
    <g id="patch_3">
     <path d="M 411.869952 191.190953 
@@ -53,7 +53,7 @@ Q 402.630912 125.016594 402.630912 131.379513
 L 402.630912 184.828034 
 Q 402.630912 191.190953 411.869952 191.190953 
 z
-" clip-path="url(#p195a724229)" style="fill: #d9534f; opacity: 0.95"/>
+" clip-path="url(#pa45b3e20b0)" style="fill: #d9534f; opacity: 0.95"/>
    </g>
    <g id="patch_4">
     <path d="M 196.292352 220.884576 
@@ -66,7 +66,7 @@ Q 187.053312 163.194109 187.053312 169.557028
 L 187.053312 214.521656 
 Q 187.053312 220.884576 196.292352 220.884576 
 z
-" clip-path="url(#p195a724229)" style="fill: #2b5c8f; opacity: 0.95"/>
+" clip-path="url(#pa45b3e20b0)" style="fill: #2b5c8f; opacity: 0.95"/>
    </g>
    <g id="patch_5">
     <path d="M 411.869952 305.723497 
@@ -79,7 +79,7 @@ Q 402.630912 243.791085 402.630912 250.154004
 L 402.630912 299.360578 
 Q 402.630912 305.723497 411.869952 305.723497 
 z
-" clip-path="url(#p195a724229)" style="fill: #d9534f; opacity: 0.95"/>
+" clip-path="url(#pa45b3e20b0)" style="fill: #d9534f; opacity: 0.95"/>
    </g>
    <g id="patch_6">
     <path d="M 196.292352 343.901012 
@@ -92,7 +92,7 @@ Q 187.053312 281.968599 187.053312 288.331519
 L 187.053312 337.538093 
 Q 187.053312 343.901012 196.292352 343.901012 
 z
-" clip-path="url(#p195a724229)" style="fill: #2e8b57; opacity: 0.95"/>
+" clip-path="url(#pa45b3e20b0)" style="fill: #2e8b57; opacity: 0.95"/>
    </g>
    <g id="patch_7">
     <path d="M 73.105152 445.707719 
@@ -105,7 +105,7 @@ Q 63.866112 362.565575 63.866112 368.928494
 L 63.866112 439.344799 
 Q 63.866112 445.707719 73.105152 445.707719 
 z
-" clip-path="url(#p195a724229)" style="fill: #fef8e7; stroke: #f0ad4e; stroke-width: 1.5; stroke-linejoin: miter"/>
+" clip-path="url(#pa45b3e20b0)" style="fill: #fef8e7; stroke: #f0ad4e; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- Requested PhysioNet Cohort -->
@@ -3817,7 +3817,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p195a724229">
+  <clipPath id="pa45b3e20b0">
    <rect x="7.2" y="30.845391" width="615.936" height="424.194609"/>
   </clipPath>
  </defs>

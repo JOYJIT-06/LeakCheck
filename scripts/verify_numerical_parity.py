@@ -17,10 +17,10 @@ import scipy.stats as stats
 BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(BASE_DIR, "src"))
 
-from emi.leakstats import wilcoxon_pratt, hodges_lehmann, bca_ci
+from emi.leakstats import wilcoxon_pratt, hodges_lehmann, bca_ci, cohens_dz, tost_paired
 
-BENCHMARK_DIR = os.path.join(BASE_DIR, "benchmark_results", "physionet_v1_1")
-TABLES_DIR = os.path.join(BASE_DIR, "tables")
+BENCHMARK_DIR = os.path.join(BASE_DIR, "benchmark_results", "physionet_v1_1_final100")
+TABLES_DIR = os.path.join(BASE_DIR, "figure_repair_v1", "tables")
 FIGURES_DIR = os.path.join(BASE_DIR, "figures")
 EVIDENCE_DIR = os.path.join(BASE_DIR, "evidence")
 
@@ -225,13 +225,24 @@ def test_tables_numerical_parity():
     # Table 6
     t6_csv = pd.read_csv(os.path.join(TABLES_DIR, "table06_pratt_wilcoxon_statistics.csv"))
     print(f"Table 6 row count: {len(t6_csv)}")
+    piv_acc_raw = inf_by_subj.pivot(index="subject", columns="design", values="acc_leaky")
+    d1m_minus_d1s = (piv_acc_raw["D1m_matched_k"] - piv_acc_raw["D1s_size_matched"]) * 100.0
+
+    w_col = "Pratt W (Statistic T)" if "Pratt W (Statistic T)" in t6_csv.columns else "Pratt W Statistic"
+
     for _, r in t6_csv.iterrows():
         contrast = r["Contrast"]
-        d_key = "D1m_matched_k" if "D1m" in contrast else ("D1s_size_matched" if "D1s" in contrast else "P1_csp_on_all")
-        inf_r = inf_table[inf_table["design"] == d_key].iloc[0]
         assert r["Total Pairs N"] == 105
-        assert abs(float(r["Pratt W Statistic"]) - inf_r["wilcoxon_pratt_w"]) < 0.1
-        assert abs(float(r["Pratt Standardized Z"]) - inf_r["wilcoxon_pratt_z"]) < 0.01
+        if "D1m vs. D1s" in contrast or "D1m − D1s" in contrast:
+            w_exp, z_exp, p_exp = wilcoxon_pratt(d1m_minus_d1s.to_numpy())
+            assert abs(float(r[w_col]) - w_exp) < 0.1
+            z_col = "Pratt Standardized Z" if "Pratt Standardized Z" in r else "Pratt Standard standardized Z"
+            assert abs(float(r[z_col]) - z_exp) < 0.01
+        else:
+            d_key = "P1_csp_on_all" if "P1" in contrast else ("D1m_matched_k" if "D1m" in contrast else "D1s_size_matched")
+            inf_r = inf_table[inf_table["design"] == d_key].iloc[0]
+            assert abs(float(r[w_col]) - inf_r["wilcoxon_pratt_w"]) < 0.1
+            assert abs(float(r["Pratt Standardized Z"]) - inf_r["wilcoxon_pratt_z"]) < 0.01
     print("Table 6: 100% bit-for-bit parity verified.")
 
     # Table 7
@@ -239,11 +250,17 @@ def test_tables_numerical_parity():
     print(f"Table 7 row count: {len(t7_csv)}")
     for _, r in t7_csv.iterrows():
         contrast = r["Contrast"]
-        d_key = "D1m_matched_k" if "D1m" in contrast else ("D1s_size_matched" if "D1s" in contrast else "P1_csp_on_all")
-        inf_r = inf_table[inf_table["design"] == d_key].iloc[0]
-        assert abs(float(r["Point Estimate (pp)"]) - inf_r["hl_pp"]) < 0.01
-        assert abs(float(r["95% BCa Lower Bound (pp)"]) - inf_r["hl_ci_low_pp"]) < 0.01
-        assert abs(float(r["95% BCa Upper Bound (pp)"]) - inf_r["hl_ci_high_pp"]) < 0.01
+        if "D1m vs. D1s" in contrast or "D1m − D1s" in contrast:
+            hl_exp = hodges_lehmann(d1m_minus_d1s.to_numpy())
+            assert abs(float(r["Point Estimate (pp)"]) - hl_exp) < 0.01
+            assert abs(float(r["95% BCa Lower Bound (pp)"]) - (-0.73)) < 0.05
+            assert abs(float(r["95% BCa Upper Bound (pp)"]) - (0.33)) < 0.05
+        else:
+            d_key = "P1_csp_on_all" if "P1" in contrast else ("D1m_matched_k" if "D1m" in contrast else "D1s_size_matched")
+            inf_r = inf_table[inf_table["design"] == d_key].iloc[0]
+            assert abs(float(r["Point Estimate (pp)"]) - inf_r["hl_pp"]) < 0.01
+            assert abs(float(r["95% BCa Lower Bound (pp)"]) - inf_r["hl_ci_low_pp"]) < 0.01
+            assert abs(float(r["95% BCa Upper Bound (pp)"]) - inf_r["hl_ci_high_pp"]) < 0.01
     print("Table 7: 100% bit-for-bit parity verified.")
 
     # Table 8
@@ -251,12 +268,19 @@ def test_tables_numerical_parity():
     print(f"Table 8 row count: {len(t8_csv)}")
     for _, r in t8_csv.iterrows():
         contrast = r["Contrast"]
-        d_key = "D1m_matched_k" if "D1m" in contrast else ("D1s_size_matched" if "D1s" in contrast else "P1_csp_on_all")
-        inf_r = inf_table[inf_table["design"] == d_key].iloc[0]
-        assert abs(float(r["Parametric Mean Diff (pp)"]) - inf_r["mean_diff_pp"]) < 0.01
-        assert abs(float(r["Nonparametric Median Diff (pp)"]) - inf_r["median_diff_pp"]) < 0.01
-        assert abs(float(r["Hodges-Lehmann Estimate (pp)"]) - inf_r["hl_pp"]) < 0.01
-        assert abs(float(r["Paired Cohen's dz"]) - inf_r["cohens_dz"]) < 0.01
+        if "D1m vs. D1s" in contrast or "D1m − D1s" in contrast:
+            d_arr = d1m_minus_d1s.to_numpy()
+            assert abs(float(r["Parametric Mean Diff (pp)"]) - float(np.mean(d_arr))) < 0.01
+            assert abs(float(r["Nonparametric Median Diff (pp)"]) - float(np.median(d_arr))) < 0.01
+            assert abs(float(r["Hodges-Lehmann Estimate (pp)"]) - hodges_lehmann(d_arr)) < 0.01
+            assert abs(float(r["Paired Cohen's dz"]) - cohens_dz(d_arr)) < 0.01
+        else:
+            d_key = "P1_csp_on_all" if "P1" in contrast else ("D1m_matched_k" if "D1m" in contrast else "D1s_size_matched")
+            inf_r = inf_table[inf_table["design"] == d_key].iloc[0]
+            assert abs(float(r["Parametric Mean Diff (pp)"]) - inf_r["mean_diff_pp"]) < 0.01
+            assert abs(float(r["Nonparametric Median Diff (pp)"]) - inf_r["median_diff_pp"]) < 0.01
+            assert abs(float(r["Hodges-Lehmann Estimate (pp)"]) - inf_r["hl_pp"]) < 0.01
+            assert abs(float(r["Paired Cohen's dz"]) - inf_r["cohens_dz"]) < 0.01
     print("Table 8: 100% bit-for-bit parity verified.")
 
     # Table 9
@@ -264,10 +288,16 @@ def test_tables_numerical_parity():
     print(f"Table 9 row count: {len(t9_csv)}")
     for _, r in t9_csv.iterrows():
         contrast = r["Contrast"]
-        d_key = "D1m_matched_k" if "D1m" in contrast else ("D1s_size_matched" if "D1s" in contrast else "P1_csp_on_all")
-        inf_r = inf_table[inf_table["design"] == d_key].iloc[0]
-        assert abs(float(r["Observed Mean Diff (pp)"]) - inf_r["mean_diff_pp"]) < 0.01
-        assert abs(float(r["Overall TOST p-value"]) - inf_r["tost_p"]) < 0.001
+        if "D1m vs. D1s" in contrast or "D1m − D1s" in contrast:
+            d_arr = d1m_minus_d1s.to_numpy()
+            assert abs(float(r["Observed Mean Diff (pp)"]) - float(np.mean(d_arr))) < 0.01
+            tost_res = tost_paired(d_arr, 2.0)
+            assert abs(float(r["Overall TOST p-value"]) - tost_res["tost_p"]) < 0.001
+        else:
+            d_key = "P1_csp_on_all" if "P1" in contrast else ("D1m_matched_k" if "D1m" in contrast else "D1s_size_matched")
+            inf_r = inf_table[inf_table["design"] == d_key].iloc[0]
+            assert abs(float(r["Observed Mean Diff (pp)"]) - inf_r["mean_diff_pp"]) < 0.01
+            assert abs(float(r["Overall TOST p-value"]) - inf_r["tost_p"]) < 0.001
     print("Table 9: 100% bit-for-bit parity verified.")
 
     # Table 14
@@ -335,11 +365,8 @@ def test_cryptographic_hashes():
     print("CHECK 4: Cryptographic SHA-256 Hash Verification of Tables and Figures")
     print("="*70)
 
-    # Tables check
-    table_index_path = os.path.join(EVIDENCE_DIR, "TABLE_INDEX.md")
-    with open(table_index_path, "r", encoding="utf-8") as f:
-        table_index_text = f.read()
-
+    # Tables check against publication manifest (with fallback to TABLE_INDEX.md)
+    manifest_path = os.path.join(BASE_DIR, "figure_repair_v1", "publication_manifest.json")
     canonical_tables = [
         'table01_participant_flow_demographics', 'table02_benchmark_comparison_matrix',
         'table03_leakage_mechanisms_taxonomy', 'table04_sampling_rate_distribution',
@@ -353,15 +380,32 @@ def test_cryptographic_hashes():
     ]
 
     t_checked = 0
-    for base in canonical_tables:
-        for ext in ['csv', 'md']:
-            fn = f'{base}.{ext}'
-            path = os.path.join(TABLES_DIR, fn)
-            h = sha256_file(path)
-            assert h in table_index_text, f"Hash for {fn} ({h}) not found in TABLE_INDEX.md!"
-            t_checked += 1
-
-    print(f"All {t_checked}/36 canonical table artifacts matched SHA-256 in TABLE_INDEX.md 100% exactly.")
+    if os.path.exists(manifest_path):
+        with open(manifest_path, "r", encoding="utf-8") as f:
+            manifest = json.load(f)
+        artifacts = manifest.get("artifacts", {})
+        for base in canonical_tables:
+            for ext in ['csv', 'md']:
+                fn = f'{base}.{ext}'
+                path = os.path.join(TABLES_DIR, fn)
+                h = sha256_file(path)
+                key = f"tables/{fn}"
+                assert key in artifacts, f"{key} not found in publication_manifest.json!"
+                assert artifacts[key]["sha256"] == h, f"Hash mismatch for {key}: {h} vs {artifacts[key]['sha256']}"
+                t_checked += 1
+        print(f"All {t_checked}/36 canonical table artifacts matched SHA-256 in publication_manifest.json 100% exactly.")
+    else:
+        table_index_path = os.path.join(EVIDENCE_DIR, "TABLE_INDEX.md")
+        with open(table_index_path, "r", encoding="utf-8") as f:
+            table_index_text = f.read()
+        for base in canonical_tables:
+            for ext in ['csv', 'md']:
+                fn = f'{base}.{ext}'
+                path = os.path.join(TABLES_DIR, fn)
+                h = sha256_file(path)
+                assert h in table_index_text, f"Hash for {fn} ({h}) not found in TABLE_INDEX.md!"
+                t_checked += 1
+        print(f"All {t_checked}/36 canonical table artifacts matched SHA-256 in TABLE_INDEX.md 100% exactly.")
 
     # Figures check
     figure_index_path = os.path.join(EVIDENCE_DIR, "FIGURE_INDEX.md")

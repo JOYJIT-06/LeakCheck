@@ -1,0 +1,3899 @@
+{
+  "dataset_name": "PhysioNet EEG Motor Movement/Imagery Database (EEGMMIDB)",
+  "protocol_version": "LeakCheck V1.1 Repaired",
+  "benchmark_id": "physionet_v1_1_full_run",
+  "requested_subjects_total": 109,
+  "included_subjects_total": 105,
+  "excluded_subjects_total": 4,
+  "inclusion_rate_percent": 96.33,
+  "excluded_subject_ids": [
+    "S044",
+    "S069",
+    "S086",
+    "S091"
+  ],
+  "historical_draft_line_95_refutation": {
+    "refuted_claim": "Historical manuscript draft line 95 claimed S088, S092, S100, S104 were excluded for corrupted sampling rates or technical failure.",
+    "verdict": "FALSE (HISTORICAL DRAFT CLAIM FORMALLY REFUTED)",
+    "empirical_evidence": {
+      "S088": {
+        "status": "INCLUDED",
+        "n_trials": 53,
+        "sfreq_hz": 128.0,
+        "delta_p1_pp": 15.09,
+        "delta_d1s_pp": -10.0
+      },
+      "S092": {
+        "status": "INCLUDED",
+        "n_trials": 57,
+        "sfreq_hz": 128.0,
+        "delta_p1_pp": 24.56,
+        "delta_d1s_pp": -0.7
+      },
+      "S100": {
+        "status": "INCLUDED",
+        "n_trials": 34,
+        "sfreq_hz": 128.0,
+        "delta_p1_pp": 26.47,
+        "delta_d1s_pp": 5.0
+      },
+      "S104": {
+        "status": "INCLUDED",
+        "n_trials": 42,
+        "sfreq_hz": 160.0,
+        "delta_p1_pp": 40.48,
+        "delta_d1s_pp": 4.4
+      }
+    }
+  },
+  "subjects": {
+    "S001": {
+      "subject_id": "S001",
+      "subject_num": 1,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-001",
+      "cache_sha256": "c6530823121ca4008f8d2d83b9d2f72043aca311f539a19b5e570cb7bdbfc463",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        14,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5455,
+          "acc_leaky": 0.6091,
+          "delta_pp": 6.36
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5455,
+          "acc_leaky": 0.6068,
+          "delta_pp": 6.14
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5455,
+          "acc_leaky": 0.9091,
+          "delta_pp": 36.36
+        }
+      }
+    },
+    "S002": {
+      "subject_id": "S002",
+      "subject_num": 2,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-002",
+      "cache_sha256": "9ec4c089b01ba472b5c4600960542359c3276c5f5ca17aadc640644e4c065a86",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.8222,
+          "acc_leaky": 0.6622,
+          "delta_pp": -16.0
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.8222,
+          "acc_leaky": 0.6667,
+          "delta_pp": -15.56
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.8222,
+          "acc_leaky": 0.8,
+          "delta_pp": -2.22
+        }
+      }
+    },
+    "S003": {
+      "subject_id": "S003",
+      "subject_num": 3,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-003",
+      "cache_sha256": "82a463c30ee7b4d81a11d797d65102c0a66a3d343020be6231e22815a3f0d857",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        14,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5227,
+          "acc_leaky": 0.5318,
+          "delta_pp": 0.91
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5227,
+          "acc_leaky": 0.5295,
+          "delta_pp": 0.68
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5227,
+          "acc_leaky": 0.6818,
+          "delta_pp": 15.91
+        }
+      }
+    },
+    "S004": {
+      "subject_id": "S004",
+      "subject_num": 4,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-004",
+      "cache_sha256": "25ba0327cd61b3d7baa79f54dd8398efcce113c326e7891c1c082bfa65693f3d",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4667,
+          "acc_leaky": 0.5244,
+          "delta_pp": 5.78
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4667,
+          "acc_leaky": 0.5067,
+          "delta_pp": 4.0
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4667,
+          "acc_leaky": 0.6222,
+          "delta_pp": 15.56
+        }
+      }
+    },
+    "S005": {
+      "subject_id": "S005",
+      "subject_num": 5,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-005",
+      "cache_sha256": "e7de1c61646b8d17ea85ca657e53a134f17283844a13e06783187d3acc61fac6",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6,
+          "acc_leaky": 0.4533,
+          "delta_pp": -14.67
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6,
+          "acc_leaky": 0.4378,
+          "delta_pp": -16.22
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6,
+          "acc_leaky": 1.0,
+          "delta_pp": 40.0
+        }
+      }
+    },
+    "S006": {
+      "subject_id": "S006",
+      "subject_num": 6,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-006",
+      "cache_sha256": "44ed9bf3c8c2c65025e8cffca2178d89fc016e11e82e3823a98dadff1045b3b6",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.4356,
+          "delta_pp": -0.89
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.4656,
+          "delta_pp": 2.11
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.8444,
+          "delta_pp": 40.0
+        }
+      }
+    },
+    "S007": {
+      "subject_id": "S007",
+      "subject_num": 7,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-007",
+      "cache_sha256": "5e0f3830396a1f1f2a0529c6b415c59dba6199bb07ba0c68c13a85733df63d22",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 1.0,
+          "acc_leaky": 0.9778,
+          "delta_pp": -2.22
+        },
+        "D1s_size_matched": {
+          "acc_ref": 1.0,
+          "acc_leaky": 0.9633,
+          "delta_pp": -3.67
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 1.0,
+          "acc_leaky": 0.9778,
+          "delta_pp": -2.22
+        }
+      }
+    },
+    "S008": {
+      "subject_id": "S008",
+      "subject_num": 8,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-008",
+      "cache_sha256": "a846b383760e8b5722d3e324a1f89f89688aa0da8d893abe4ff5fd91069a48e4",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.44,
+          "delta_pp": -11.56
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.4267,
+          "delta_pp": -12.89
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 1.0,
+          "delta_pp": 44.44
+        }
+      }
+    },
+    "S009": {
+      "subject_id": "S009",
+      "subject_num": 9,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-009",
+      "cache_sha256": "f7e0fa7e1b9a7ba07c9b0269c560d4c64af6f58ac87b44dd27b2922653acb27c",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.3911,
+          "delta_pp": -12.0
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.4033,
+          "delta_pp": -10.78
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 1.0,
+          "delta_pp": 48.89
+        }
+      }
+    },
+    "S010": {
+      "subject_id": "S010",
+      "subject_num": 10,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-010",
+      "cache_sha256": "6d04056617cff7604a9e9c8251f7fae1cf34cd7e142671f97aab8911064dad8c",
+      "n_trials": 43,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        14,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.7209,
+          "acc_leaky": 0.5395,
+          "delta_pp": -18.14
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.7209,
+          "acc_leaky": 0.5337,
+          "delta_pp": -18.72
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.7209,
+          "acc_leaky": 0.8837,
+          "delta_pp": 16.28
+        }
+      }
+    },
+    "S011": {
+      "subject_id": "S011",
+      "subject_num": 11,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-011",
+      "cache_sha256": "4d0312046c8e8e6d3d6eb0018a0c9acbef88530d5ade1a0970f4a020bd0bea7b",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4889,
+          "acc_leaky": 0.6311,
+          "delta_pp": 14.22
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4889,
+          "acc_leaky": 0.6133,
+          "delta_pp": 12.44
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4889,
+          "acc_leaky": 0.6889,
+          "delta_pp": 20.0
+        }
+      }
+    },
+    "S012": {
+      "subject_id": "S012",
+      "subject_num": 12,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-012",
+      "cache_sha256": "fa8379f1bc9f3a59b01203b2e34c3ffb7272621f91f355afd21454f1e319a382",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6136,
+          "acc_leaky": 0.5682,
+          "delta_pp": -4.55
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6136,
+          "acc_leaky": 0.542,
+          "delta_pp": -7.16
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6136,
+          "acc_leaky": 0.8409,
+          "delta_pp": 22.73
+        }
+      }
+    },
+    "S013": {
+      "subject_id": "S013",
+      "subject_num": 13,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-013",
+      "cache_sha256": "ce86345e090eb2f57125c106e9bfd6bb9b95a2cc72bd3b901345e327c8151541",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.4889,
+          "delta_pp": -6.67
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.49,
+          "delta_pp": -6.56
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.7556,
+          "delta_pp": 20.0
+        }
+      }
+    },
+    "S014": {
+      "subject_id": "S014",
+      "subject_num": 14,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-014",
+      "cache_sha256": "76c091a4b71d43cbb887bef941a3c559a22d2607a60d1036261803e7dda164d7",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.4978,
+          "delta_pp": -1.33
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.4833,
+          "delta_pp": -2.78
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.9111,
+          "delta_pp": 40.0
+        }
+      }
+    },
+    "S015": {
+      "subject_id": "S015",
+      "subject_num": 15,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-015",
+      "cache_sha256": "4896670b43d31c36ad766340c3e8987690dde55c82b9c257cbf43cdbce8196af",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.52,
+          "delta_pp": -5.78
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.5289,
+          "delta_pp": -4.89
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.8667,
+          "delta_pp": 28.89
+        }
+      }
+    },
+    "S016": {
+      "subject_id": "S016",
+      "subject_num": 16,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-016",
+      "cache_sha256": "b5536065400c954175fec454ee94e65b85cd81d2776d855c3597e3b1b35bba28",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5333,
+          "acc_leaky": 0.5111,
+          "delta_pp": -2.22
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5333,
+          "acc_leaky": 0.4978,
+          "delta_pp": -3.56
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5333,
+          "acc_leaky": 0.8,
+          "delta_pp": 26.67
+        }
+      }
+    },
+    "S017": {
+      "subject_id": "S017",
+      "subject_num": 17,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-017",
+      "cache_sha256": "e59066eee5d375a1aaa290ecb6417dd5974a8a364335f1be18413c2d6c64b674",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.4356,
+          "delta_pp": -12.0
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.3956,
+          "delta_pp": -16.0
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.8444,
+          "delta_pp": 28.89
+        }
+      }
+    },
+    "S018": {
+      "subject_id": "S018",
+      "subject_num": 18,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-018",
+      "cache_sha256": "be5901aab3448b031f25720846947827c2e62ae0c105b46b19b8e0474d231c9b",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.3778,
+          "delta_pp": -13.33
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.4089,
+          "delta_pp": -10.22
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.9333,
+          "delta_pp": 42.22
+        }
+      }
+    },
+    "S019": {
+      "subject_id": "S019",
+      "subject_num": 19,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-019",
+      "cache_sha256": "3ce556c1df2eb30c7704e6d23c96fe1d2d6aa64a6d233c52454d4bd76a3a2b79",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.4889,
+          "delta_pp": 4.44
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.4844,
+          "delta_pp": 4.0
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.8222,
+          "delta_pp": 37.78
+        }
+      }
+    },
+    "S020": {
+      "subject_id": "S020",
+      "subject_num": 20,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-020",
+      "cache_sha256": "b5683e054b416228fda28d24781b0f9c6c9152f3e3f7bcf33063a10c7f7e18c3",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.4889,
+          "delta_pp": -8.89
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.4211,
+          "delta_pp": -15.67
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.9556,
+          "delta_pp": 37.78
+        }
+      }
+    },
+    "S021": {
+      "subject_id": "S021",
+      "subject_num": 21,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-021",
+      "cache_sha256": "efb0a32c9837fc871951993572949cfdbe61bd69d071d7d4f9fe0ee034a7b8c1",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6889,
+          "acc_leaky": 0.4711,
+          "delta_pp": -21.78
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6889,
+          "acc_leaky": 0.4889,
+          "delta_pp": -20.0
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6889,
+          "acc_leaky": 0.8,
+          "delta_pp": 11.11
+        }
+      }
+    },
+    "S022": {
+      "subject_id": "S022",
+      "subject_num": 22,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-022",
+      "cache_sha256": "458137e66c6c277b462bffb5c8737e002fe780f2893c45dc7449256a85555b96",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        14,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5682,
+          "acc_leaky": 0.4409,
+          "delta_pp": -12.73
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5682,
+          "acc_leaky": 0.4625,
+          "delta_pp": -10.57
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5682,
+          "acc_leaky": 0.8864,
+          "delta_pp": 31.82
+        }
+      }
+    },
+    "S023": {
+      "subject_id": "S023",
+      "subject_num": 23,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-023",
+      "cache_sha256": "60c295e3dbcfbab955e51858c0ab89e6d3e000b10a6cf7b50284a603c6577760",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.5333,
+          "delta_pp": -4.44
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.54,
+          "delta_pp": -3.78
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.6444,
+          "delta_pp": 6.67
+        }
+      }
+    },
+    "S024": {
+      "subject_id": "S024",
+      "subject_num": 24,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-024",
+      "cache_sha256": "de519eb75029ce986cb54ce0b37f46b4dec5bf48e23f18f5f99294d154b446ee",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6222,
+          "acc_leaky": 0.4356,
+          "delta_pp": -18.67
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6222,
+          "acc_leaky": 0.4567,
+          "delta_pp": -16.56
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6222,
+          "acc_leaky": 0.6889,
+          "delta_pp": 6.67
+        }
+      }
+    },
+    "S025": {
+      "subject_id": "S025",
+      "subject_num": 25,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-025",
+      "cache_sha256": "36e58c3725790c9c8597bdfdbbf88ab7c42ed2ad76715f9be5d1a7a04243816e",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.4933,
+          "delta_pp": -1.78
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.5122,
+          "delta_pp": 0.11
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.8667,
+          "delta_pp": 35.56
+        }
+      }
+    },
+    "S026": {
+      "subject_id": "S026",
+      "subject_num": 26,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-026",
+      "cache_sha256": "4d7acdab191be5440eb161fd00bbca0de000147c9bd89354bf0e75ff3b79a0c4",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6889,
+          "acc_leaky": 0.6489,
+          "delta_pp": -4.0
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6889,
+          "acc_leaky": 0.5711,
+          "delta_pp": -11.78
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6889,
+          "acc_leaky": 0.7111,
+          "delta_pp": 2.22
+        }
+      }
+    },
+    "S027": {
+      "subject_id": "S027",
+      "subject_num": 27,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-027",
+      "cache_sha256": "6373e8b6de8989d63cd1b795536546c00e876d17f6a666bdd4e0525216201e4a",
+      "n_trials": 43,
+      "n_runs": 3,
+      "trials_per_run": [
+        13,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4419,
+          "acc_leaky": 0.5488,
+          "delta_pp": 10.7
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4419,
+          "acc_leaky": 0.5465,
+          "delta_pp": 10.47
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4419,
+          "acc_leaky": 0.7209,
+          "delta_pp": 27.91
+        }
+      }
+    },
+    "S028": {
+      "subject_id": "S028",
+      "subject_num": 28,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-028",
+      "cache_sha256": "c23dbae41afc4080106464260bd9e3ca6eb67278550b6ef3251f8080eb7b9189",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.3111,
+          "acc_leaky": 0.4,
+          "delta_pp": 8.89
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.3111,
+          "acc_leaky": 0.39,
+          "delta_pp": 7.89
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.3111,
+          "acc_leaky": 0.7778,
+          "delta_pp": 46.67
+        }
+      }
+    },
+    "S029": {
+      "subject_id": "S029",
+      "subject_num": 29,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-029",
+      "cache_sha256": "526297e2e3aa4864c7bc5ce8c449a1645b43902714544cc809d8fd8bf4d88c17",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 1.0,
+          "acc_leaky": 1.0,
+          "delta_pp": 0.0
+        },
+        "D1s_size_matched": {
+          "acc_ref": 1.0,
+          "acc_leaky": 0.9978,
+          "delta_pp": -0.22
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 1.0,
+          "acc_leaky": 1.0,
+          "delta_pp": 0.0
+        }
+      }
+    },
+    "S030": {
+      "subject_id": "S030",
+      "subject_num": 30,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-030",
+      "cache_sha256": "fa2d5469360c8ef37749ef59e561d1d04cc23c14c66371c192bf7014f94d338e",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6,
+          "acc_leaky": 0.3911,
+          "delta_pp": -20.89
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6,
+          "acc_leaky": 0.4144,
+          "delta_pp": -18.56
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6,
+          "acc_leaky": 0.5111,
+          "delta_pp": -8.89
+        }
+      }
+    },
+    "S031": {
+      "subject_id": "S031",
+      "subject_num": 31,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-031",
+      "cache_sha256": "f8c95b6e5089cd5e434c6696fc5f5fc43f0af9f24a9e826c2ba620290920381b",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.8222,
+          "acc_leaky": 0.7378,
+          "delta_pp": -8.44
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.8222,
+          "acc_leaky": 0.7033,
+          "delta_pp": -11.89
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.8222,
+          "acc_leaky": 0.9778,
+          "delta_pp": 15.56
+        }
+      }
+    },
+    "S032": {
+      "subject_id": "S032",
+      "subject_num": 32,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-032",
+      "cache_sha256": "3e9c529324e79bbcf930d7b7462313d81c920d45a11b0dbafe30083777b96495",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        14,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6136,
+          "acc_leaky": 0.5909,
+          "delta_pp": -2.27
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6136,
+          "acc_leaky": 0.6045,
+          "delta_pp": -0.91
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6136,
+          "acc_leaky": 0.6364,
+          "delta_pp": 2.27
+        }
+      }
+    },
+    "S033": {
+      "subject_id": "S033",
+      "subject_num": 33,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-033",
+      "cache_sha256": "0c6f21e4786c33de3db1a19846f6dd75a7387e612ffd293a623b6efc714f7a81",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.7556,
+          "acc_leaky": 0.6711,
+          "delta_pp": -8.44
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.7556,
+          "acc_leaky": 0.6878,
+          "delta_pp": -6.78
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.7556,
+          "acc_leaky": 0.8,
+          "delta_pp": 4.44
+        }
+      }
+    },
+    "S034": {
+      "subject_id": "S034",
+      "subject_num": 34,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-034",
+      "cache_sha256": "f34905cfc5845281b1d10c85e36e3f0e9d6614f6817cd41f87b19bdd201939cd",
+      "n_trials": 43,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        14,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6977,
+          "acc_leaky": 0.7628,
+          "delta_pp": 6.51
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6977,
+          "acc_leaky": 0.7767,
+          "delta_pp": 7.91
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6977,
+          "acc_leaky": 0.8372,
+          "delta_pp": 13.95
+        }
+      }
+    },
+    "S035": {
+      "subject_id": "S035",
+      "subject_num": 35,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-035",
+      "cache_sha256": "f6cef6b536df471de34c1d39603f8c81ef61dd0cf35f29ed7725ffb17879b8e5",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.76,
+          "delta_pp": 20.44
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.7533,
+          "delta_pp": 19.78
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.9333,
+          "delta_pp": 37.78
+        }
+      }
+    },
+    "S036": {
+      "subject_id": "S036",
+      "subject_num": 36,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-036",
+      "cache_sha256": "54e9cea51f97aa10abd7ccfb33acf2ebf920045e9ec5921b47fdbd884c6456cc",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.4667,
+          "delta_pp": -8.89
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.4389,
+          "delta_pp": -11.67
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.6222,
+          "delta_pp": 6.67
+        }
+      }
+    },
+    "S037": {
+      "subject_id": "S037",
+      "subject_num": 37,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-037",
+      "cache_sha256": "eedf5384713ab09d7bcda0b709484ef582fc5c4d1c36d90c1d3e2f2a489bd10e",
+      "n_trials": 43,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        14,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5814,
+          "acc_leaky": 0.4093,
+          "delta_pp": -17.21
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5814,
+          "acc_leaky": 0.4337,
+          "delta_pp": -14.77
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5814,
+          "acc_leaky": 0.6279,
+          "delta_pp": 4.65
+        }
+      }
+    },
+    "S038": {
+      "subject_id": "S038",
+      "subject_num": 38,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-038",
+      "cache_sha256": "fdadc9eef985c081b97eb647e9eb9fc4897ed20a38096ec5eeea13390a1cb718",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.5422,
+          "delta_pp": -3.56
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.5267,
+          "delta_pp": -5.11
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.7778,
+          "delta_pp": 20.0
+        }
+      }
+    },
+    "S039": {
+      "subject_id": "S039",
+      "subject_num": 39,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-039",
+      "cache_sha256": "acfd7fea15027d9ff4f28a403c3453a144377174c040deee3f63ee79106f13ff",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.4444,
+          "delta_pp": -6.67
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.4556,
+          "delta_pp": -5.56
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.6667,
+          "delta_pp": 15.56
+        }
+      }
+    },
+    "S040": {
+      "subject_id": "S040",
+      "subject_num": 40,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-040",
+      "cache_sha256": "4c8a7a4f96c939a50864c2c54eb59f2c6ea563eb0c9f0080e2b9c34b46e96e72",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        14,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5455,
+          "acc_leaky": 0.55,
+          "delta_pp": 0.45
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5455,
+          "acc_leaky": 0.4909,
+          "delta_pp": -5.45
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5455,
+          "acc_leaky": 0.9091,
+          "delta_pp": 36.36
+        }
+      }
+    },
+    "S041": {
+      "subject_id": "S041",
+      "subject_num": 41,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-041",
+      "cache_sha256": "80354d031025f07b2b27f9eade9ca42c7f93faa307a794d724e9788bbba18d7f",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        14,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4091,
+          "acc_leaky": 0.4,
+          "delta_pp": -0.91
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4091,
+          "acc_leaky": 0.458,
+          "delta_pp": 4.89
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4091,
+          "acc_leaky": 0.8182,
+          "delta_pp": 40.91
+        }
+      }
+    },
+    "S042": {
+      "subject_id": "S042",
+      "subject_num": 42,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-042",
+      "cache_sha256": "6171e51d6b20ba510025507a9d9f5dac3a99602b8364c0bdb2f3934d6622a155",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.8,
+          "acc_leaky": 0.7822,
+          "delta_pp": -1.78
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.8,
+          "acc_leaky": 0.7911,
+          "delta_pp": -0.89
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.8,
+          "acc_leaky": 0.9111,
+          "delta_pp": 11.11
+        }
+      }
+    },
+    "S043": {
+      "subject_id": "S043",
+      "subject_num": 43,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-043",
+      "cache_sha256": "d3fce47160fa6e27bf9b57f224339928329ee9d7232ded0e653a0ff97ba1ab65",
+      "n_trials": 43,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        13,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5581,
+          "acc_leaky": 0.4837,
+          "delta_pp": -7.44
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5581,
+          "acc_leaky": 0.5453,
+          "delta_pp": -1.28
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5581,
+          "acc_leaky": 0.6744,
+          "delta_pp": 11.63
+        }
+      }
+    },
+    "S044": {
+      "subject_id": "S044",
+      "subject_num": 44,
+      "status": "EXCLUDED",
+      "rejection_category": "AUTOMATED_PREPROCESSING_QC",
+      "rejection_rationale": "Quality-control channel rejection >15% bad channels (12 of 64 channels flagged bad)",
+      "cache_exists": false,
+      "cache_path": null,
+      "cache_sha256": null,
+      "n_trials": 0,
+      "n_runs": 3,
+      "trials_per_run": [],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {}
+    },
+    "S045": {
+      "subject_id": "S045",
+      "subject_num": 45,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-045",
+      "cache_sha256": "1ddf2bb6beaceaf6b3042865e3930320f7334a578485cb6707b2de674dfca09a",
+      "n_trials": 43,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        14,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4884,
+          "acc_leaky": 0.4465,
+          "delta_pp": -4.19
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4884,
+          "acc_leaky": 0.4907,
+          "delta_pp": 0.23
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4884,
+          "acc_leaky": 0.9302,
+          "delta_pp": 44.19
+        }
+      }
+    },
+    "S046": {
+      "subject_id": "S046",
+      "subject_num": 46,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-046",
+      "cache_sha256": "9f710664abc18b563e244c464ad43781c2e502a9b4a39b1dd3e9742ab8e56fc1",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5455,
+          "acc_leaky": 0.4318,
+          "delta_pp": -11.36
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5455,
+          "acc_leaky": 0.4477,
+          "delta_pp": -9.77
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5455,
+          "acc_leaky": 0.75,
+          "delta_pp": 20.45
+        }
+      }
+    },
+    "S047": {
+      "subject_id": "S047",
+      "subject_num": 47,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-047",
+      "cache_sha256": "b1623cc23bf9d3b24d0d9fd05c1372b59fde7811411443ce516ee9cccba3fe9a",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.3556,
+          "acc_leaky": 0.4489,
+          "delta_pp": 9.33
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.3556,
+          "acc_leaky": 0.5022,
+          "delta_pp": 14.67
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.3556,
+          "acc_leaky": 0.8,
+          "delta_pp": 44.44
+        }
+      }
+    },
+    "S048": {
+      "subject_id": "S048",
+      "subject_num": 48,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-048",
+      "cache_sha256": "f735652545fdb1028cd6ae8a4d444f36f787134b21f773b972c88692cd8dae9d",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6222,
+          "acc_leaky": 0.5867,
+          "delta_pp": -3.56
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6222,
+          "acc_leaky": 0.5967,
+          "delta_pp": -2.56
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6222,
+          "acc_leaky": 0.8222,
+          "delta_pp": 20.0
+        }
+      }
+    },
+    "S049": {
+      "subject_id": "S049",
+      "subject_num": 49,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-049",
+      "cache_sha256": "216851e4030f2be8e66c1058cb532f327630ad3de9c800e552a486b2c6d03936",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.7045,
+          "acc_leaky": 0.6545,
+          "delta_pp": -5.0
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.7045,
+          "acc_leaky": 0.5955,
+          "delta_pp": -10.91
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.7045,
+          "acc_leaky": 0.7955,
+          "delta_pp": 9.09
+        }
+      }
+    },
+    "S050": {
+      "subject_id": "S050",
+      "subject_num": 50,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-050",
+      "cache_sha256": "4598dcffea0b99707f3f6f314635be8d1254807466c0615e3c10692b8081c56f",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.5289,
+          "delta_pp": 8.44
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.5356,
+          "delta_pp": 9.11
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.8667,
+          "delta_pp": 42.22
+        }
+      }
+    },
+    "S051": {
+      "subject_id": "S051",
+      "subject_num": 51,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-051",
+      "cache_sha256": "e7b862747da24768c7975d1ade9c728f91b1787c27649f4dd6ce4e2d4d9aafa6",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.4533,
+          "delta_pp": -10.22
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.4422,
+          "delta_pp": -11.33
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.5111,
+          "delta_pp": -4.44
+        }
+      }
+    },
+    "S052": {
+      "subject_id": "S052",
+      "subject_num": 52,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-052",
+      "cache_sha256": "a129760cb966fbab5a6a771c0b1d189386c88c5f53bfc2b22066746da6eba1fd",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6667,
+          "acc_leaky": 0.6044,
+          "delta_pp": -6.22
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6667,
+          "acc_leaky": 0.6289,
+          "delta_pp": -3.78
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6667,
+          "acc_leaky": 0.8222,
+          "delta_pp": 15.56
+        }
+      }
+    },
+    "S053": {
+      "subject_id": "S053",
+      "subject_num": 53,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-053",
+      "cache_sha256": "f736b34aaeaf60ee6744f0247eba8420590221034c8308eaeac66e18ce5fe7e6",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.8222,
+          "acc_leaky": 0.7956,
+          "delta_pp": -2.67
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.8222,
+          "acc_leaky": 0.7956,
+          "delta_pp": -2.67
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.8222,
+          "acc_leaky": 0.9333,
+          "delta_pp": 11.11
+        }
+      }
+    },
+    "S054": {
+      "subject_id": "S054",
+      "subject_num": 54,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-054",
+      "cache_sha256": "4f8d5f24c219dd80f72c2df7272dff39c2c8ea7abbbf8b66d4f1434622c1a065",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        14,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.8182,
+          "acc_leaky": 0.7136,
+          "delta_pp": -10.45
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.8182,
+          "acc_leaky": 0.6841,
+          "delta_pp": -13.41
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.8182,
+          "acc_leaky": 0.8636,
+          "delta_pp": 4.55
+        }
+      }
+    },
+    "S055": {
+      "subject_id": "S055",
+      "subject_num": 55,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-055",
+      "cache_sha256": "2a2cb839d533b40d5bb8eaca606832cb69152f4d617cb7776d537fe3ca84520f",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.7111,
+          "acc_leaky": 0.6356,
+          "delta_pp": -7.56
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.7111,
+          "acc_leaky": 0.67,
+          "delta_pp": -4.11
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.7111,
+          "acc_leaky": 0.8667,
+          "delta_pp": 15.56
+        }
+      }
+    },
+    "S056": {
+      "subject_id": "S056",
+      "subject_num": 56,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-056",
+      "cache_sha256": "bf9f8cb33172e23792edf10891717e3c96aeb32b13ad42f9b7852e4b8e0bcace",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.9318,
+          "acc_leaky": 0.8318,
+          "delta_pp": -10.0
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.9318,
+          "acc_leaky": 0.8239,
+          "delta_pp": -10.8
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.9318,
+          "acc_leaky": 0.9773,
+          "delta_pp": 4.55
+        }
+      }
+    },
+    "S057": {
+      "subject_id": "S057",
+      "subject_num": 57,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-057",
+      "cache_sha256": "ea76c110b84ab7ec24e059b4d9a3d5aea5be22b6130509f454e7f7652f31846f",
+      "n_trials": 40,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        10,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.55,
+          "acc_leaky": 0.355,
+          "delta_pp": -19.5
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.55,
+          "acc_leaky": 0.3913,
+          "delta_pp": -15.88
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.55,
+          "acc_leaky": 0.875,
+          "delta_pp": 32.5
+        }
+      }
+    },
+    "S058": {
+      "subject_id": "S058",
+      "subject_num": 58,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-058",
+      "cache_sha256": "ea7d0fa19e1b039cdc1368fee686f0d6793bd1673906a5213f53386d0fee8fd7",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4222,
+          "acc_leaky": 0.5156,
+          "delta_pp": 9.33
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4222,
+          "acc_leaky": 0.4933,
+          "delta_pp": 7.11
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4222,
+          "acc_leaky": 0.6889,
+          "delta_pp": 26.67
+        }
+      }
+    },
+    "S059": {
+      "subject_id": "S059",
+      "subject_num": 59,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-059",
+      "cache_sha256": "47f2882bd28f8eb0ce93ffe623ef1cd235f793a59242b93f5cb5fb831953a639",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.3822,
+          "delta_pp": -6.22
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.3956,
+          "delta_pp": -4.89
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.6444,
+          "delta_pp": 20.0
+        }
+      }
+    },
+    "S060": {
+      "subject_id": "S060",
+      "subject_num": 60,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-060",
+      "cache_sha256": "ad64bd2f6c1cda36b91ff9d1913ccdad132ae309d30553208061b0a4b51f5aa0",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        14,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.8409,
+          "acc_leaky": 0.7955,
+          "delta_pp": -4.55
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.8409,
+          "acc_leaky": 0.8102,
+          "delta_pp": -3.07
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.8409,
+          "acc_leaky": 0.9091,
+          "delta_pp": 6.82
+        }
+      }
+    },
+    "S061": {
+      "subject_id": "S061",
+      "subject_num": 61,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-061",
+      "cache_sha256": "11d6bbd3277c64e2362eb9ebb862bca5ede2d51ab40551d7b2659390cd94f708",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6444,
+          "acc_leaky": 0.5333,
+          "delta_pp": -11.11
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6444,
+          "acc_leaky": 0.4933,
+          "delta_pp": -15.11
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6444,
+          "acc_leaky": 0.9333,
+          "delta_pp": 28.89
+        }
+      }
+    },
+    "S062": {
+      "subject_id": "S062",
+      "subject_num": 62,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-062",
+      "cache_sha256": "356deaefaa76897cc6622cc1c3b7116d448ae29eda9c440e5b1101d7ef299e2f",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.9333,
+          "acc_leaky": 0.8178,
+          "delta_pp": -11.56
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.9333,
+          "acc_leaky": 0.8444,
+          "delta_pp": -8.89
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.9333,
+          "acc_leaky": 1.0,
+          "delta_pp": 6.67
+        }
+      }
+    },
+    "S063": {
+      "subject_id": "S063",
+      "subject_num": 63,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-063",
+      "cache_sha256": "d6dc6e3c8183bc5a7da2b9b8d2235f7257e8c8172c23bfeeec8e60f72dd2f6f3",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6222,
+          "acc_leaky": 0.5111,
+          "delta_pp": -11.11
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6222,
+          "acc_leaky": 0.4933,
+          "delta_pp": -12.89
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6222,
+          "acc_leaky": 0.8,
+          "delta_pp": 17.78
+        }
+      }
+    },
+    "S064": {
+      "subject_id": "S064",
+      "subject_num": 64,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-064",
+      "cache_sha256": "cf8db5ca87ac902812f86e3f12e16c441d1c50da736981d9decc0a8700f50ef7",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4545,
+          "acc_leaky": 0.4364,
+          "delta_pp": -1.82
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4545,
+          "acc_leaky": 0.4489,
+          "delta_pp": -0.57
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4545,
+          "acc_leaky": 0.8636,
+          "delta_pp": 40.91
+        }
+      }
+    },
+    "S065": {
+      "subject_id": "S065",
+      "subject_num": 65,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-065",
+      "cache_sha256": "d9c7fe10cc54246d5a1ccdf095455ca46e01ee17b902bc92f460f1569761a1cd",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6222,
+          "acc_leaky": 0.4844,
+          "delta_pp": -13.78
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6222,
+          "acc_leaky": 0.4333,
+          "delta_pp": -18.89
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6222,
+          "acc_leaky": 0.9111,
+          "delta_pp": 28.89
+        }
+      }
+    },
+    "S066": {
+      "subject_id": "S066",
+      "subject_num": 66,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-066",
+      "cache_sha256": "021de189b5e23ca75119836a40132cf4579f369e100d01142d5f2f3604cef775",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.44,
+          "delta_pp": -13.78
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.44,
+          "delta_pp": -13.78
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.7778,
+          "delta_pp": 20.0
+        }
+      }
+    },
+    "S067": {
+      "subject_id": "S067",
+      "subject_num": 67,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-067",
+      "cache_sha256": "9daa122a27b64286a4ef387bf55bab9bb3118a373ec3a50c973bb13e362d5e4f",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4667,
+          "acc_leaky": 0.4711,
+          "delta_pp": 0.44
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4667,
+          "acc_leaky": 0.4622,
+          "delta_pp": -0.44
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4667,
+          "acc_leaky": 0.5778,
+          "delta_pp": 11.11
+        }
+      }
+    },
+    "S068": {
+      "subject_id": "S068",
+      "subject_num": 68,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-068",
+      "cache_sha256": "a25906ca2081177102a073995dce26b768a9fbce02b32c6031f78b101ca78789",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        14,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6818,
+          "acc_leaky": 0.4227,
+          "delta_pp": -25.91
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6818,
+          "acc_leaky": 0.4364,
+          "delta_pp": -24.55
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6818,
+          "acc_leaky": 0.9545,
+          "delta_pp": 27.27
+        }
+      }
+    },
+    "S069": {
+      "subject_id": "S069",
+      "subject_num": 69,
+      "status": "EXCLUDED",
+      "rejection_category": "AUTOMATED_PREPROCESSING_QC",
+      "rejection_rationale": "Quality-control channel rejection >15% bad channels (12 of 64 channels flagged bad)",
+      "cache_exists": false,
+      "cache_path": null,
+      "cache_sha256": null,
+      "n_trials": 0,
+      "n_runs": 3,
+      "trials_per_run": [],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {}
+    },
+    "S070": {
+      "subject_id": "S070",
+      "subject_num": 70,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-070",
+      "cache_sha256": "403a9b7740181a1066796c58eade6910b9c4180ef9d181d411575c7c1e9c99ce",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.6933,
+          "delta_pp": 11.56
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.6867,
+          "delta_pp": 10.89
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.8444,
+          "delta_pp": 26.67
+        }
+      }
+    },
+    "S071": {
+      "subject_id": "S071",
+      "subject_num": 71,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-071",
+      "cache_sha256": "142ce21bc83910976274ce98503a436f0ca480c930d728be2dea87a35f63218f",
+      "n_trials": 41,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        11
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.7317,
+          "acc_leaky": 0.6732,
+          "delta_pp": -5.85
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.7317,
+          "acc_leaky": 0.6427,
+          "delta_pp": -8.9
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.7317,
+          "acc_leaky": 0.8293,
+          "delta_pp": 9.76
+        }
+      }
+    },
+    "S072": {
+      "subject_id": "S072",
+      "subject_num": 72,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-072",
+      "cache_sha256": "5eacdd24b18b9449fac7a6eeb87e3ebdbd981fff330bf46bf0877ec0609440bd",
+      "n_trials": 43,
+      "n_runs": 3,
+      "trials_per_run": [
+        14,
+        14,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.8372,
+          "acc_leaky": 0.8605,
+          "delta_pp": 2.33
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.8372,
+          "acc_leaky": 0.8674,
+          "delta_pp": 3.02
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.8372,
+          "acc_leaky": 0.8605,
+          "delta_pp": 2.33
+        }
+      }
+    },
+    "S073": {
+      "subject_id": "S073",
+      "subject_num": 73,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-073",
+      "cache_sha256": "c71b439bc146eafc0fb292328c9017b3e99c3f17b4d0adb8747c4511c83ffb65",
+      "n_trials": 42,
+      "n_runs": 3,
+      "trials_per_run": [
+        14,
+        14,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4524,
+          "acc_leaky": 0.4,
+          "delta_pp": -5.24
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4524,
+          "acc_leaky": 0.4083,
+          "delta_pp": -4.4
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4524,
+          "acc_leaky": 0.8095,
+          "delta_pp": 35.71
+        }
+      }
+    },
+    "S074": {
+      "subject_id": "S074",
+      "subject_num": 74,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-074",
+      "cache_sha256": "4b1f7248062de3174a7675bf4ad93d33269077fb7ca019e7b101df989609e704",
+      "n_trials": 43,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        14,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6047,
+          "acc_leaky": 0.4698,
+          "delta_pp": -13.49
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6047,
+          "acc_leaky": 0.514,
+          "delta_pp": -9.07
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6047,
+          "acc_leaky": 0.7442,
+          "delta_pp": 13.95
+        }
+      }
+    },
+    "S075": {
+      "subject_id": "S075",
+      "subject_num": 75,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-075",
+      "cache_sha256": "1c8f1fc24f6bacb86b7c1281ff732dbc8218a0c41a5ea2a6190c2ca0e8cc95f5",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6889,
+          "acc_leaky": 0.5378,
+          "delta_pp": -15.11
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6889,
+          "acc_leaky": 0.5322,
+          "delta_pp": -15.67
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6889,
+          "acc_leaky": 0.8667,
+          "delta_pp": 17.78
+        }
+      }
+    },
+    "S076": {
+      "subject_id": "S076",
+      "subject_num": 76,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-076",
+      "cache_sha256": "010fe651e2abde671af09059b33ab63a4e1a93b183fe52286ff8d8306cd8fdee",
+      "n_trials": 42,
+      "n_runs": 3,
+      "trials_per_run": [
+        14,
+        14,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4524,
+          "acc_leaky": 0.4571,
+          "delta_pp": 0.48
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4524,
+          "acc_leaky": 0.4631,
+          "delta_pp": 1.07
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4524,
+          "acc_leaky": 0.5952,
+          "delta_pp": 14.29
+        }
+      }
+    },
+    "S077": {
+      "subject_id": "S077",
+      "subject_num": 77,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-077",
+      "cache_sha256": "dd596c9747e39d9ff9320de813267ad710d6ba916df2377a716ea0c1dc1b166b",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.3778,
+          "acc_leaky": 0.3778,
+          "delta_pp": 0.0
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.3778,
+          "acc_leaky": 0.3922,
+          "delta_pp": 1.44
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.3778,
+          "acc_leaky": 0.7778,
+          "delta_pp": 40.0
+        }
+      }
+    },
+    "S078": {
+      "subject_id": "S078",
+      "subject_num": 78,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-078",
+      "cache_sha256": "b1511ac9b4a319d161838b4b129a3c8f464f00f05a2362fca47b74adb197ba62",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        14,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4773,
+          "acc_leaky": 0.3682,
+          "delta_pp": -10.91
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4773,
+          "acc_leaky": 0.3989,
+          "delta_pp": -7.84
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4773,
+          "acc_leaky": 0.7955,
+          "delta_pp": 31.82
+        }
+      }
+    },
+    "S079": {
+      "subject_id": "S079",
+      "subject_num": 79,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-079",
+      "cache_sha256": "d1693aeb3e1a6830c06a4ef0f689f63149c0b308266f98054ba810711abdab7e",
+      "n_trials": 43,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        14,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4419,
+          "acc_leaky": 0.5442,
+          "delta_pp": 10.23
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4419,
+          "acc_leaky": 0.5407,
+          "delta_pp": 9.88
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4419,
+          "acc_leaky": 0.907,
+          "delta_pp": 46.51
+        }
+      }
+    },
+    "S080": {
+      "subject_id": "S080",
+      "subject_num": 80,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-080",
+      "cache_sha256": "68e4cd4231c7b8ddf542ce88e163cfb24977b2cd3c2b5d7cbd757d63bb776ad1",
+      "n_trials": 42,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        12
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5952,
+          "acc_leaky": 0.4286,
+          "delta_pp": -16.67
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5952,
+          "acc_leaky": 0.4429,
+          "delta_pp": -15.24
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5952,
+          "acc_leaky": 0.881,
+          "delta_pp": 28.57
+        }
+      }
+    },
+    "S081": {
+      "subject_id": "S081",
+      "subject_num": 81,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-081",
+      "cache_sha256": "15571302ab2f4eee6070773c6c91605b681fd42e5ff052cfd360592d0e1f6ce7",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.4489,
+          "delta_pp": -10.67
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.4356,
+          "delta_pp": -12.0
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.8667,
+          "delta_pp": 31.11
+        }
+      }
+    },
+    "S082": {
+      "subject_id": "S082",
+      "subject_num": 82,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-082",
+      "cache_sha256": "afa5e6e0c42240067f694db3b80bcee4ea21f9f59fca8cf91a0030c73245ad55",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6889,
+          "acc_leaky": 0.5067,
+          "delta_pp": -18.22
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6889,
+          "acc_leaky": 0.5078,
+          "delta_pp": -18.11
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6889,
+          "acc_leaky": 0.8222,
+          "delta_pp": 13.33
+        }
+      }
+    },
+    "S083": {
+      "subject_id": "S083",
+      "subject_num": 83,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-083",
+      "cache_sha256": "e3f461ad500766539ad40b483c2cbcd821568a339c2e326c65734cccb2933170",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6136,
+          "acc_leaky": 0.4909,
+          "delta_pp": -12.27
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6136,
+          "acc_leaky": 0.5034,
+          "delta_pp": -11.02
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6136,
+          "acc_leaky": 0.9318,
+          "delta_pp": 31.82
+        }
+      }
+    },
+    "S084": {
+      "subject_id": "S084",
+      "subject_num": 84,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-084",
+      "cache_sha256": "cf29a145c648201b77aa566a0f7837323b240cb0e35e6e00470c137e8404de91",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6444,
+          "acc_leaky": 0.5467,
+          "delta_pp": -9.78
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6444,
+          "acc_leaky": 0.5622,
+          "delta_pp": -8.22
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6444,
+          "acc_leaky": 0.8,
+          "delta_pp": 15.56
+        }
+      }
+    },
+    "S085": {
+      "subject_id": "S085",
+      "subject_num": 85,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-085",
+      "cache_sha256": "4cb15783553b79b58264d6969a902b0ddd447222c9ebec93c02c1be6e61d17e0",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.7556,
+          "acc_leaky": 0.8089,
+          "delta_pp": 5.33
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.7556,
+          "acc_leaky": 0.7822,
+          "delta_pp": 2.67
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.7556,
+          "acc_leaky": 0.8889,
+          "delta_pp": 13.33
+        }
+      }
+    },
+    "S086": {
+      "subject_id": "S086",
+      "subject_num": 86,
+      "status": "EXCLUDED",
+      "rejection_category": "MINIMUM_TRIAL_THRESHOLD_VIOLATION",
+      "rejection_rationale": "Sample size threshold violation: 24 trials < minimum 30 threshold (< 30; min_trials=30 in settings.json)",
+      "cache_exists": false,
+      "cache_path": null,
+      "cache_sha256": null,
+      "n_trials": 24,
+      "n_runs": 3,
+      "trials_per_run": [
+        5,
+        4,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {}
+    },
+    "S087": {
+      "subject_id": "S087",
+      "subject_num": 87,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-087",
+      "cache_sha256": "44d4d6d01efc947853474b67e549a77f19cb4577204973ad09e38aa686daa44c",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.4933,
+          "delta_pp": -6.22
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.4733,
+          "delta_pp": -8.22
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.8444,
+          "delta_pp": 28.89
+        }
+      }
+    },
+    "S088": {
+      "subject_id": "S088",
+      "subject_num": 88,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-088",
+      "cache_sha256": "21a5d6ea3f25fb805e28e626b43b14fbf295beed76ff1e54663d594d2339ac00",
+      "n_trials": 53,
+      "n_runs": 3,
+      "trials_per_run": [
+        19,
+        15,
+        19
+      ],
+      "sfreq": 128.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.566,
+          "acc_leaky": 0.4906,
+          "delta_pp": -7.55
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.566,
+          "acc_leaky": 0.466,
+          "delta_pp": -10.0
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.566,
+          "acc_leaky": 0.717,
+          "delta_pp": 15.09
+        }
+      }
+    },
+    "S089": {
+      "subject_id": "S089",
+      "subject_num": 89,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-089",
+      "cache_sha256": "95f57153c9a39e14aae1807e4b63341db92ee67225391017c2342fd99f665923",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.4178,
+          "delta_pp": -13.78
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.4367,
+          "delta_pp": -11.89
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.6222,
+          "delta_pp": 6.67
+        }
+      }
+    },
+    "S090": {
+      "subject_id": "S090",
+      "subject_num": 90,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-090",
+      "cache_sha256": "45c584c8a80123ee1ed91ff9a404de2a377fb2f016d0dd278f751063708492d8",
+      "n_trials": 40,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        10,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6,
+          "acc_leaky": 0.46,
+          "delta_pp": -14.0
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6,
+          "acc_leaky": 0.445,
+          "delta_pp": -15.5
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6,
+          "acc_leaky": 0.825,
+          "delta_pp": 22.5
+        }
+      }
+    },
+    "S091": {
+      "subject_id": "S091",
+      "subject_num": 91,
+      "status": "EXCLUDED",
+      "rejection_category": "AUTOMATED_PREPROCESSING_QC",
+      "rejection_rationale": "100% trials rejected by adaptive peak-to-peak thresholding (all 45 epochs dropped)",
+      "cache_exists": false,
+      "cache_path": null,
+      "cache_sha256": null,
+      "n_trials": 0,
+      "n_runs": 3,
+      "trials_per_run": [],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {}
+    },
+    "S092": {
+      "subject_id": "S092",
+      "subject_num": 92,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-092",
+      "cache_sha256": "b7becce7fab4537a662c1df04d1b3f1b72f433262258a4aebdf5d7547393620b",
+      "n_trials": 57,
+      "n_runs": 3,
+      "trials_per_run": [
+        19,
+        19,
+        19
+      ],
+      "sfreq": 128.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.614,
+          "acc_leaky": 0.6456,
+          "delta_pp": 3.16
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.614,
+          "acc_leaky": 0.607,
+          "delta_pp": -0.7
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.614,
+          "acc_leaky": 0.8596,
+          "delta_pp": 24.56
+        }
+      }
+    },
+    "S093": {
+      "subject_id": "S093",
+      "subject_num": 93,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-093",
+      "cache_sha256": "722480b9c50ca95be1a796cb9da85771f28aed4573c4b3a00927e4a8b96800ba",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        14,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.75,
+          "acc_leaky": 0.7227,
+          "delta_pp": -2.73
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.75,
+          "acc_leaky": 0.7455,
+          "delta_pp": -0.45
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.75,
+          "acc_leaky": 0.8409,
+          "delta_pp": 9.09
+        }
+      }
+    },
+    "S094": {
+      "subject_id": "S094",
+      "subject_num": 94,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-094",
+      "cache_sha256": "6d3d7af494baa4ea846f14fcdb2600614433277d2f2361476f8e8656eef885b0",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.8444,
+          "acc_leaky": 0.7733,
+          "delta_pp": -7.11
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.8444,
+          "acc_leaky": 0.7544,
+          "delta_pp": -9.0
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.8444,
+          "acc_leaky": 0.9333,
+          "delta_pp": 8.89
+        }
+      }
+    },
+    "S095": {
+      "subject_id": "S095",
+      "subject_num": 95,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-095",
+      "cache_sha256": "7d6f059a0fa7e4cce725c7a4c40912a677004593556f7f0bafd042dba62ca04b",
+      "n_trials": 43,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        13
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4884,
+          "acc_leaky": 0.4791,
+          "delta_pp": -0.93
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4884,
+          "acc_leaky": 0.4698,
+          "delta_pp": -1.86
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4884,
+          "acc_leaky": 0.6977,
+          "delta_pp": 20.93
+        }
+      }
+    },
+    "S096": {
+      "subject_id": "S096",
+      "subject_num": 96,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-096",
+      "cache_sha256": "3da6b1aa1d8b5da3dd8cf1a08caf91cbf69f9920914debcb647c1829e1015241",
+      "n_trials": 44,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5909,
+          "acc_leaky": 0.5364,
+          "delta_pp": -5.45
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5909,
+          "acc_leaky": 0.5148,
+          "delta_pp": -7.61
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5909,
+          "acc_leaky": 0.6591,
+          "delta_pp": 6.82
+        }
+      }
+    },
+    "S097": {
+      "subject_id": "S097",
+      "subject_num": 97,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-097",
+      "cache_sha256": "1ca8ecebd17d4b8a9dc96563ac5e6568c70fc042333dcc97c9378b932af25646",
+      "n_trials": 43,
+      "n_runs": 3,
+      "trials_per_run": [
+        14,
+        15,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4884,
+          "acc_leaky": 0.5209,
+          "delta_pp": 3.26
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4884,
+          "acc_leaky": 0.4814,
+          "delta_pp": -0.7
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4884,
+          "acc_leaky": 0.907,
+          "delta_pp": 41.86
+        }
+      }
+    },
+    "S098": {
+      "subject_id": "S098",
+      "subject_num": 98,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-098",
+      "cache_sha256": "894cb5743e3c2d7aab8b55789f7dfa1e9b01370dc097c960cd7cfc35449adc58",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.6044,
+          "delta_pp": 4.89
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.5933,
+          "delta_pp": 3.78
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5556,
+          "acc_leaky": 0.8444,
+          "delta_pp": 28.89
+        }
+      }
+    },
+    "S099": {
+      "subject_id": "S099",
+      "subject_num": 99,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-099",
+      "cache_sha256": "5721fb780c1b92ee618621e8ed99fda893d42cf271546f5f25793e6960af8966",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.4667,
+          "delta_pp": 2.22
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.4689,
+          "delta_pp": 2.44
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.6222,
+          "delta_pp": 17.78
+        }
+      }
+    },
+    "S100": {
+      "subject_id": "S100",
+      "subject_num": 100,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-100",
+      "cache_sha256": "7eac91ca63253b54869c7ff662d50cc2491133f0db74501731c3072d68e2f672",
+      "n_trials": 34,
+      "n_runs": 3,
+      "trials_per_run": [
+        10,
+        12,
+        12
+      ],
+      "sfreq": 128.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6176,
+          "acc_leaky": 0.6647,
+          "delta_pp": 4.71
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6176,
+          "acc_leaky": 0.6676,
+          "delta_pp": 5.0
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6176,
+          "acc_leaky": 0.8824,
+          "delta_pp": 26.47
+        }
+      }
+    },
+    "S101": {
+      "subject_id": "S101",
+      "subject_num": 101,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-101",
+      "cache_sha256": "d6adfc8ffe8ed38c0843f860ab4c74d6b66b2961dc8a3b9a75d2d498969e828b",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.4133,
+          "delta_pp": -3.11
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.4189,
+          "delta_pp": -2.56
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.4444,
+          "acc_leaky": 0.9778,
+          "delta_pp": 53.33
+        }
+      }
+    },
+    "S102": {
+      "subject_id": "S102",
+      "subject_num": 102,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-102",
+      "cache_sha256": "1107bde880d36479efe62e5e3ea78b5bbdd2a3c87b78dd809444066614c64fd3",
+      "n_trials": 42,
+      "n_runs": 3,
+      "trials_per_run": [
+        14,
+        14,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5952,
+          "acc_leaky": 0.3952,
+          "delta_pp": -20.0
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5952,
+          "acc_leaky": 0.4381,
+          "delta_pp": -15.71
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5952,
+          "acc_leaky": 0.9286,
+          "delta_pp": 33.33
+        }
+      }
+    },
+    "S103": {
+      "subject_id": "S103",
+      "subject_num": 103,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-103",
+      "cache_sha256": "2815684f0d547eab44e40f2d743f775c49af1e8a61b014546eddd7ce49a60476",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.5111,
+          "delta_pp": 0.0
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.46,
+          "delta_pp": -5.11
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.6667,
+          "delta_pp": 15.56
+        }
+      }
+    },
+    "S104": {
+      "subject_id": "S104",
+      "subject_num": 104,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-104",
+      "cache_sha256": "1f84a2a84bc8653f12a5ed8532dd6b4b51b000b20c72d49797f65035178f6b45",
+      "n_trials": 42,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        12,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5238,
+          "acc_leaky": 0.5095,
+          "delta_pp": -1.43
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5238,
+          "acc_leaky": 0.5679,
+          "delta_pp": 4.4
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5238,
+          "acc_leaky": 0.9286,
+          "delta_pp": 40.48
+        }
+      }
+    },
+    "S105": {
+      "subject_id": "S105",
+      "subject_num": 105,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-105",
+      "cache_sha256": "612926208a7d388fdf371bb360d8429fe44d207ab824fc478df5975d5602fcb1",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.4489,
+          "delta_pp": -6.22
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.4833,
+          "delta_pp": -2.78
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.7111,
+          "delta_pp": 20.0
+        }
+      }
+    },
+    "S106": {
+      "subject_id": "S106",
+      "subject_num": 106,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-106",
+      "cache_sha256": "cdb27206dc7f5131fd3784a96ed055ddbbd7df10f1f09dc5340a8445fec58a37",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.4133,
+          "delta_pp": -16.44
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.4722,
+          "delta_pp": -10.56
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5778,
+          "acc_leaky": 0.9111,
+          "delta_pp": 33.33
+        }
+      }
+    },
+    "S107": {
+      "subject_id": "S107",
+      "subject_num": 107,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-107",
+      "cache_sha256": "a1cd842ee9b3a2a96aaec12cba7fe186db9d60cad01d6c0dc3adb864bb5ee730",
+      "n_trials": 43,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        14,
+        14
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6047,
+          "acc_leaky": 0.3814,
+          "delta_pp": -22.33
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6047,
+          "acc_leaky": 0.457,
+          "delta_pp": -14.77
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6047,
+          "acc_leaky": 0.8605,
+          "delta_pp": 25.58
+        }
+      }
+    },
+    "S108": {
+      "subject_id": "S108",
+      "subject_num": 108,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-108",
+      "cache_sha256": "2654e27fe728cdf7ae1b0b528ec2fd514c3375439753c2260e477c393d902ed8",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.6889,
+          "acc_leaky": 0.5511,
+          "delta_pp": -13.78
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.6889,
+          "acc_leaky": 0.6011,
+          "delta_pp": -8.78
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.6889,
+          "acc_leaky": 0.9111,
+          "delta_pp": 22.22
+        }
+      }
+    },
+    "S109": {
+      "subject_id": "S109",
+      "subject_num": 109,
+      "status": "INCLUDED",
+      "rejection_category": null,
+      "rejection_rationale": null,
+      "cache_exists": true,
+      "cache_path": "physionet_repaired_sub-109",
+      "cache_sha256": "080451c9be2ba0d63a0f97143e48b275ee97a60ba5cf00f2cfc4af635d10add4",
+      "n_trials": 45,
+      "n_runs": 3,
+      "trials_per_run": [
+        15,
+        15,
+        15
+      ],
+      "sfreq": 160.0,
+      "n_channels": 64,
+      "accuracies": {
+        "D1m_matched_k": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.4756,
+          "delta_pp": -3.56
+        },
+        "D1s_size_matched": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.4789,
+          "delta_pp": -3.22
+        },
+        "P1_csp_on_all": {
+          "acc_ref": 0.5111,
+          "acc_leaky": 0.9333,
+          "delta_pp": 42.22
+        }
+      }
+    }
+  }
+}

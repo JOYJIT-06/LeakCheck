@@ -94,7 +94,23 @@ LeakCheck_paper_evidence/
 benchmark_results/physionet_rebuilt/
 paper_evidence/
 
-# Private manuscript drafts and local crosscheck scripts (preserved locally)
+# Private manuscript drafts, papers, and local working files (preserved locally on laptop)
+paper/
+paper/**
 manuscript/
 manuscript/**
 analysis/recompute_and_crosscheck.py
+
+# Archived v2 materials (preserved locally on laptop, excluded from v1.1 repo)
+archive/v2/
+archive/v2/**
+archive/legacy_figures_unused/
+archive/legacy_figures_unused/**
+
+# Temporary scratch and audit scaffolding (preserved locally on laptop)
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+leakstats_numbered.txt
+FORMULA_REFERENCE.md
+VERIFICATION.md
+audit_output/

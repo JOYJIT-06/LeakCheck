@@ -1,0 +1,5055 @@
+{
+  "S001": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5,
+      "n_train": 29,
+      "n_test": 14,
+      "threshold_uv": 247.06485045670993,
+      "bad_channels": [
+        "Fp1",
+        "FT8",
+        "T8",
+        "T10",
+        "TP8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 406.15043227320564,
+      "bad_channels": [
+        "Fp1",
+        "AF7",
+        "FT8",
+        "T8",
+        "T10",
+        "TP8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 400.5427478329641,
+      "bad_channels": [
+        "Fp1",
+        "FT8",
+        "T10",
+        "TP8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S002": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "AF7",
+        "T10",
+        "TP8",
+        "P8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.8666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 242.2592145821078,
+      "bad_channels": [
+        "TP8"
+      ],
+      "ica_excluded": [
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.8666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fp2",
+        "AF7",
+        "AF8",
+        "T10",
+        "TP8"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S003": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 800.0,
+      "bad_channels": [
+        "Fp1",
+        "Fp2",
+        "AF7"
+      ],
+      "ica_excluded": []
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5,
+      "n_train": 29,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF4",
+        "AF8",
+        "F6"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 214.95153736510525,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7"
+      ],
+      "ica_excluded": [
+        0,
+        2
+      ]
+    }
+  ],
+  "S004": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "FC1",
+        "FT8"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "FT8"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.3333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "FT8"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S005": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 232.59701765185918,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 311.22663292742607,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 227.12073799938617,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S006": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 302.0772176658736,
+      "bad_channels": [
+        "Fp1"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 338.94431565238017,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 251.01363290650684,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S007": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 1.0,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 259.3680754938161,
+      "bad_channels": [
+        "Fp1",
+        "AF7",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 1.0,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 251.64322068726827,
+      "bad_channels": [
+        "AF7",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 1.0,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 308.20982400671267,
+      "bad_channels": [
+        "AF7",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S008": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF4",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF4",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S009": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 576.9355007145331,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 519.5621738050334,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 547.4620136252456,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S010": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.8,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 588.4859235461965,
+      "bad_channels": [
+        "C6"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.7142857142857143,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 420.97175547638255,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6428571428571429,
+      "n_train": 28,
+      "n_test": 14,
+      "threshold_uv": 369.21020153065996,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        4
+      ]
+    }
+  ],
+  "S011": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fp2",
+        "AF7",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S012": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 257.88438536081543,
+      "bad_channels": [
+        "O2",
+        "Iz"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.7333333333333333,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 268.83747768267733,
+      "bad_channels": [
+        "Fp1",
+        "T9",
+        "Iz"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5714285714285714,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 200.96574060016414,
+      "bad_channels": [
+        "Fp1",
+        "T9",
+        "Iz"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S013": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 800.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF4",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 800.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF3",
+        "AF4",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 800.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF4",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S014": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 218.06631935147826,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "T8",
+        "T10",
+        "TP8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 259.00251252140396,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "TP8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 219.4126171543195,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "TP8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S015": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 260.75036401031133,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF8",
+        "T8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 381.7743724264365,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF8",
+        "F7",
+        "T10",
+        "TP8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 340.5215363119155,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF8",
+        "T10",
+        "TP8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S016": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "AF8"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S017": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 800.0,
+      "bad_channels": [
+        "T10",
+        "TP8"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 800.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 674.4829845323661,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S018": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 226.86545730403358,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": []
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 292.65667053796085,
+      "bad_channels": [],
+      "ica_excluded": []
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 282.11618541094055,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S019": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 427.7068267215059,
+      "bad_channels": [
+        "Fp1",
+        "Fp2",
+        "AF7",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        2
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.3333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 539.6486453356611,
+      "bad_channels": [
+        "Fp1",
+        "Fp2",
+        "AF7",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        2
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 506.79313572395745,
+      "bad_channels": [
+        "Fp1",
+        "Fp2",
+        "AF7",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S020": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S021": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "C5",
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "F1",
+        "Iz"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "C5",
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8",
+        "F1",
+        "Iz"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "C5",
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8",
+        "F1",
+        "Iz"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S022": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6428571428571429,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 309.48988906051414,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 487.48212416012245,
+      "bad_channels": [
+        "Fp1",
+        "Fp2"
+      ],
+      "ica_excluded": [
+        1,
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6,
+      "n_train": 13,
+      "n_test": 15,
+      "threshold_uv": 800.0,
+      "bad_channels": [],
+      "ica_excluded": []
+    }
+  ],
+  "S023": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 799.0713095706036,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 791.0216291648098,
+      "bad_channels": [
+        "Fp1",
+        "AF7",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6666666666666666,
+      "n_train": 27,
+      "n_test": 15,
+      "threshold_uv": 335.5818797674879,
+      "bad_channels": [
+        "Fp1",
+        "AF7",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S024": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 800.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        6
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 648.2031997735,
+      "bad_channels": [],
+      "ica_excluded": [
+        4
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 800.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        5
+      ]
+    }
+  ],
+  "S025": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S026": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.8666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S027": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5384615384615384,
+      "n_train": 30,
+      "n_test": 13,
+      "threshold_uv": 339.9244828111383,
+      "bad_channels": [
+        "Fp2",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4666666666666667,
+      "n_train": 28,
+      "n_test": 15,
+      "threshold_uv": 308.3421606703558,
+      "bad_channels": [
+        "Fp2",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.3333333333333333,
+      "n_train": 28,
+      "n_test": 15,
+      "threshold_uv": 324.2604248549782,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S028": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.2,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 525.0141081055096,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.3333333333333333,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 467.6225680073371,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 479.6158238610225,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "AF7"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S029": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 1.0,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 217.51844952793226,
+      "bad_channels": [],
+      "ica_excluded": [
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 1.0,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 1.0,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        1
+      ]
+    }
+  ],
+  "S030": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp2"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S031": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 399.35782278536664,
+      "bad_channels": [
+        "T10",
+        "TP8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.8666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 391.76446559574754,
+      "bad_channels": [
+        "T8",
+        "T10",
+        "TP8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.9333333333333333,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 272.82311843051804,
+      "bad_channels": [
+        "T10",
+        "TP8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S032": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 325.0657570535384,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF4",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 525.4121141578036,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF4",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 562.2955633999441,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF4",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S033": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.8,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8"
+      ],
+      "ica_excluded": [
+        1,
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.8666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S034": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 28,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.7857142857142857,
+      "n_train": 29,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.8571428571428571,
+      "n_train": 29,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S035": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S036": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 477.7965310328436,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF8"
+      ],
+      "ica_excluded": [
+        1,
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 559.2239658518677,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 396.68128149478434,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        2
+      ]
+    }
+  ],
+  "S037": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 28,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        16
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.7142857142857143,
+      "n_train": 29,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5,
+      "n_train": 29,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        17
+      ]
+    }
+  ],
+  "S038": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 220.74862189807754,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        3
+      ]
+    }
+  ],
+  "S039": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 636.4644297890804,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 660.2951426483326,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 603.2672719966167,
+      "bad_channels": [
+        "Fp1",
+        "Fp2"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S040": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5714285714285714,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5333333333333333,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 244.71882791980482,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5333333333333333,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 231.22566279616953,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S041": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.3333333333333333,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T9",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.42857142857142855,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T9",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4666666666666667,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T9",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S042": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.8,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T9",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 1.0,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T9",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T9",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S043": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 564.4255276338725,
+      "bad_channels": [
+        "T9"
+      ],
+      "ica_excluded": [
+        1,
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6153846153846154,
+      "n_train": 29,
+      "n_test": 13,
+      "threshold_uv": 388.6551755726223,
+      "bad_channels": [
+        "T9"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6,
+      "n_train": 27,
+      "n_test": 15,
+      "threshold_uv": 341.2397581166183,
+      "bad_channels": [
+        "T9"
+      ],
+      "ica_excluded": [
+        1,
+        0
+      ]
+    }
+  ],
+  "S045": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 724.4711302393227,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        2
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.42857142857142855,
+      "n_train": 28,
+      "n_test": 14,
+      "threshold_uv": 273.53811708191756,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 267.9431950579874,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S046": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 213.22546940933594,
+      "bad_channels": [
+        "Fp2",
+        "AF8",
+        "T9",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4666666666666667,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 217.5253862401917,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8",
+        "T9",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6428571428571429,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8",
+        "T9",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S047": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.3333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fp2",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.3333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        5
+      ]
+    }
+  ],
+  "S048": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 698.1843017988026,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 675.7247309251461,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 520.0931990576131,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        1,
+        0
+      ]
+    }
+  ],
+  "S049": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 659.4228827351399,
+      "bad_channels": [
+        "Fp1",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.8666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 568.6111523294737,
+      "bad_channels": [
+        "Fp1",
+        "Fp2",
+        "AF7",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.7142857142857143,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 378.0072251513553,
+      "bad_channels": [
+        "Fp1",
+        "Fp2",
+        "AF7",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S050": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.3333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S051": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T9"
+      ],
+      "ica_excluded": [
+        1,
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T9"
+      ],
+      "ica_excluded": [
+        1,
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T9"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S052": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 676.7455539688659,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 512.9504699065939,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 469.6629053101532,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S053": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.8666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 514.8230371793147,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.8666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 405.0826728262926,
+      "bad_channels": [
+        "Fp2"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 583.4204690076467,
+      "bad_channels": [
+        "Fp2"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S054": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 406.6910125761279,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 1.0,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 301.58159182187023,
+      "bad_channels": [
+        "Fp1",
+        "Fp2",
+        "Iz"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.9333333333333333,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 292.2054837222058,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        2
+      ]
+    }
+  ],
+  "S055": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "PO8",
+        "O2",
+        "Iz"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "PO8",
+        "O2",
+        "Iz"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "PO8",
+        "O2",
+        "Iz"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S056": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.9333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 482.2080011624687,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AFz",
+        "AF4",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.8666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 525.7536057085656,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 1.0,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 396.2312265704519,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S057": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 481.01150798582216,
+      "bad_channels": [
+        "Fp1",
+        "AF7",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.8,
+      "n_train": 25,
+      "n_test": 10,
+      "threshold_uv": 291.07793461943265,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        3
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.3333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 698.9264197884279,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S058": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 404.0326292491683,
+      "bad_channels": [
+        "Fp2",
+        "AF8"
+      ],
+      "ica_excluded": [
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.3333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 253.64675827589772,
+      "bad_channels": [
+        "Fp2",
+        "AF4",
+        "AF8"
+      ],
+      "ica_excluded": [
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 454.2953608356245,
+      "bad_channels": [
+        "Fp2",
+        "AF8"
+      ],
+      "ica_excluded": [
+        1
+      ]
+    }
+  ],
+  "S059": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 333.76728069239937,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 330.6500875402979,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.3333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 327.4140521849121,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S060": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.8,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 374.700652540619,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.8571428571428571,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 300.46713178381475,
+      "bad_channels": [
+        "Fp2",
+        "AF7",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.8666666666666667,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 300.317579323591,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S061": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 527.8498813476597,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 443.6116479462288,
+      "bad_channels": [
+        "AF8",
+        "T9"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.7333333333333333,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 411.78578171455246,
+      "bad_channels": [
+        "T9"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S062": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.8666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.9333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 1.0,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S063": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 240.54240942686852,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 268.68918824588616,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 280.26355295755326,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S064": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Iz"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5333333333333333,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.35714285714285715,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Iz"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S065": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 282.3476819578637,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 254.51845075590222,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 248.1885146404444,
+      "bad_channels": [
+        "Fp1",
+        "Fp2",
+        "AF7",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S066": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.95534957330867,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "T8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 261.1305308222952,
+      "bad_channels": [
+        "T8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 283.9877341930189,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S067": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "AF7",
+        "AF3",
+        "AF8"
+      ],
+      "ica_excluded": [
+        1,
+        14
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "AF7"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        2
+      ]
+    }
+  ],
+  "S068": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6666666666666666,
+      "n_train": 28,
+      "n_test": 15,
+      "threshold_uv": 240.80123020711528,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6428571428571429,
+      "n_train": 29,
+      "n_test": 14,
+      "threshold_uv": 236.5554153152647,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.7333333333333333,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 218.31868914449825,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S070": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 272.18458266597895,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 308.6744287358207,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 247.20699002780339,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S071": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.8,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 426.2822656237802,
+      "bad_channels": [
+        "Fp1",
+        "AF7",
+        "AF8",
+        "T10",
+        "TP8",
+        "P8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 342.4369317182055,
+      "bad_channels": [
+        "Fp1",
+        "AF7",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6363636363636364,
+      "n_train": 30,
+      "n_test": 11,
+      "threshold_uv": 204.73234947114125,
+      "bad_channels": [
+        "Fp1",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S072": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.7142857142857143,
+      "n_train": 29,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "AF8",
+        "F8",
+        "T10"
+      ],
+      "ica_excluded": [
+        1,
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 1.0,
+      "n_train": 29,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "F8",
+        "T10"
+      ],
+      "ica_excluded": [
+        1,
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.8,
+      "n_train": 28,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "F8",
+        "T10"
+      ],
+      "ica_excluded": [
+        1,
+        0
+      ]
+    }
+  ],
+  "S073": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5,
+      "n_train": 28,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.35714285714285715,
+      "n_train": 28,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF8",
+        "T9",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        2
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5,
+      "n_train": 28,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S074": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6666666666666666,
+      "n_train": 28,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        1,
+        2
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.35714285714285715,
+      "n_train": 29,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.7857142857142857,
+      "n_train": 29,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S075": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 762.9429869721044,
+      "bad_channels": [
+        "Fp1",
+        "AF7",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 727.7104384453712,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.8666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 664.1597392620489,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S076": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.35714285714285715,
+      "n_train": 28,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5,
+      "n_train": 28,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fp2",
+        "AF4",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5,
+      "n_train": 28,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S077": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.2,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 427.1499185851778,
+      "bad_channels": [
+        "Fp1",
+        "Iz"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.3333333333333333,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 312.8798010766841,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 347.06129332124726,
+      "bad_channels": [
+        "Fp1"
+      ],
+      "ica_excluded": [
+        0,
+        2
+      ]
+    }
+  ],
+  "S078": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Iz"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.3333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 215.64522546921785,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S079": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 494.4651358188522,
+      "bad_channels": [
+        "Fp1",
+        "F5",
+        "T10",
+        "P1"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5,
+      "n_train": 29,
+      "n_test": 14,
+      "threshold_uv": 413.5752661354832,
+      "bad_channels": [
+        "Fp1",
+        "F5",
+        "T10",
+        "P1"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.35714285714285715,
+      "n_train": 29,
+      "n_test": 14,
+      "threshold_uv": 334.87502228587687,
+      "bad_channels": [
+        "Fp1",
+        "T10",
+        "P1"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S080": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.75,
+      "n_train": 29,
+      "n_test": 12,
+      "threshold_uv": 205.87060896767352,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S081": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 349.7516736607332,
+      "bad_channels": [],
+      "ica_excluded": []
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 520.6863832481047,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": []
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 302.23436134694157,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": []
+    }
+  ],
+  "S082": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6666666666666666,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 223.63861072695533,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6666666666666666,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 216.410292248335,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 252.5596299667172,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S083": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 366.3221535938106,
+      "bad_channels": [
+        "Fp1",
+        "AF7",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 418.6647515066438,
+      "bad_channels": [
+        "Fp1",
+        "AF7",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 280.7735524010976,
+      "bad_channels": [
+        "Fp1",
+        "Fp2",
+        "AF7",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S084": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 322.10964363885876,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 455.0171468271808,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 408.8487975193889,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S085": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "AF7",
+        "T10",
+        "O1"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.8,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S087": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 385.31442377999065,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5333333333333333,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 314.4183427903888,
+      "bad_channels": [
+        "AF8",
+        "T10",
+        "TP8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 353.8190386157647,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S088": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6842105263157895,
+      "n_train": 37,
+      "n_test": 19,
+      "threshold_uv": 390.19054035594735,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4666666666666667,
+      "n_train": 38,
+      "n_test": 15,
+      "threshold_uv": 286.2102422564917,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5263157894736842,
+      "n_train": 37,
+      "n_test": 19,
+      "threshold_uv": 358.51628080852765,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF4",
+        "AF8",
+        "F7"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S089": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        2
+      ]
+    }
+  ],
+  "S090": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 337.53705595170544,
+      "bad_channels": [],
+      "ica_excluded": [
+        1,
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6,
+      "n_train": 29,
+      "n_test": 10,
+      "threshold_uv": 800.0,
+      "bad_channels": [],
+      "ica_excluded": []
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 302.1589318103757,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S092": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5789473684210527,
+      "n_train": 38,
+      "n_test": 19,
+      "threshold_uv": 459.9881496369569,
+      "bad_channels": [
+        "T10",
+        "TP8",
+        "P8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6842105263157895,
+      "n_train": 38,
+      "n_test": 19,
+      "threshold_uv": 411.8522298272536,
+      "bad_channels": [
+        "T10",
+        "TP8",
+        "P8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.5789473684210527,
+      "n_train": 38,
+      "n_test": 19,
+      "threshold_uv": 370.06561686884123,
+      "bad_channels": [
+        "T10",
+        "TP8",
+        "P8"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S093": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6428571428571429,
+      "n_train": 29,
+      "n_test": 14,
+      "threshold_uv": 219.15262038758607,
+      "bad_channels": [
+        "T8",
+        "T10"
+      ],
+      "ica_excluded": []
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.9333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S094": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.8,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 374.64872289124895,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF4",
+        "AF8",
+        "T9",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.8,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 426.33054731396044,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF4",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.9333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 315.8584378335288,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S095": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 481.3316815555364,
+      "bad_channels": [
+        "AF4"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 485.09552683485947,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.3076923076923077,
+      "n_train": 29,
+      "n_test": 13,
+      "threshold_uv": 309.7967925488705,
+      "bad_channels": [
+        "C5",
+        "C2"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S096": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 634.8264813880396,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 800.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.7142857142857143,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 800.0,
+      "bad_channels": [
+        "T10",
+        "Iz"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S097": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5,
+      "n_train": 30,
+      "n_test": 14,
+      "threshold_uv": 258.7502860908496,
+      "bad_channels": [
+        "AF7",
+        "Iz"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6,
+      "n_train": 27,
+      "n_test": 15,
+      "threshold_uv": 212.60159184628338,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.35714285714285715,
+      "n_train": 28,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fp2",
+        "AF7"
+      ],
+      "ica_excluded": [
+        0,
+        2
+      ]
+    }
+  ],
+  "S098": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        2
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        2
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.7333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        3
+      ]
+    }
+  ],
+  "S099": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 800.0,
+      "bad_channels": [
+        "Fp1",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 740.6670856038304,
+      "bad_channels": [
+        "Fp1",
+        "Fp2",
+        "AF7",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 710.9304536191933,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S100": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6,
+      "n_train": 24,
+      "n_test": 10,
+      "threshold_uv": 272.87007899375317,
+      "bad_channels": [
+        "FC5"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5,
+      "n_train": 24,
+      "n_test": 12,
+      "threshold_uv": 368.4969871637468,
+      "bad_channels": [
+        "FC5"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.75,
+      "n_train": 24,
+      "n_test": 12,
+      "threshold_uv": 455.7022547387064,
+      "bad_channels": [
+        "FC5"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S101": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 244.06682394129984,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 276.58553600314514,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.3333333333333333,
+      "n_train": 29,
+      "n_test": 15,
+      "threshold_uv": 240.53595989519536,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S102": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5714285714285714,
+      "n_train": 28,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5714285714285714,
+      "n_train": 28,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6428571428571429,
+      "n_train": 28,
+      "n_test": 14,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S103": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 594.8521822235655,
+      "bad_channels": [
+        "T8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 505.86956611531593,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 485.5899380009576,
+      "bad_channels": [
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S104": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 27,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF4",
+        "AF8"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4166666666666667,
+      "n_train": 30,
+      "n_test": 12,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AF4",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6,
+      "n_train": 27,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AFz",
+        "AF4",
+        "AF8",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S105": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "FC5",
+        "FC1",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        10
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "FC5",
+        "FC1",
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "T9",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 200.0,
+      "bad_channels": [
+        "FC5",
+        "FC1",
+        "Fp2",
+        "T9",
+        "T10"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ],
+  "S106": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 352.445131739776,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        2
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 287.01891624654957,
+      "bad_channels": [
+        "AF7",
+        "T10"
+      ],
+      "ica_excluded": [
+        0,
+        3
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 309.8049735753415,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        2
+      ]
+    }
+  ],
+  "S107": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 581.607985921911,
+      "bad_channels": [
+        "AF8",
+        "T10",
+        "TP8",
+        "P8"
+      ],
+      "ica_excluded": []
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.7142857142857143,
+      "n_train": 29,
+      "n_test": 14,
+      "threshold_uv": 461.00869115718814,
+      "bad_channels": [
+        "AF7",
+        "AF8",
+        "T8",
+        "T10",
+        "TP8",
+        "P8"
+      ],
+      "ica_excluded": []
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6428571428571429,
+      "n_train": 28,
+      "n_test": 14,
+      "threshold_uv": 418.95944215001873,
+      "bad_channels": [
+        "AF7",
+        "AF8",
+        "T10",
+        "TP8",
+        "P8"
+      ],
+      "ica_excluded": []
+    }
+  ],
+  "S108": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.8,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 724.5206156909138,
+      "bad_channels": [
+        "Iz"
+      ],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.6666666666666666,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 800.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.6,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 800.0,
+      "bad_channels": [],
+      "ica_excluded": [
+        0,
+        1
+      ]
+    }
+  ],
+  "S109": [
+    {
+      "fold": 0,
+      "test_run": 0,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 229.10475697796466,
+      "bad_channels": [
+        "FC1",
+        "C4",
+        "Fp1",
+        "AF7",
+        "AF3",
+        "F6"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    },
+    {
+      "fold": 1,
+      "test_run": 1,
+      "acc": 0.5333333333333333,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 320.5075751779621,
+      "bad_channels": [
+        "FC1",
+        "C4",
+        "F6"
+      ],
+      "ica_excluded": [
+        0,
+        2
+      ]
+    },
+    {
+      "fold": 2,
+      "test_run": 2,
+      "acc": 0.4666666666666667,
+      "n_train": 30,
+      "n_test": 15,
+      "threshold_uv": 287.2261412528004,
+      "bad_channels": [
+        "FC1",
+        "C4",
+        "F6"
+      ],
+      "ica_excluded": [
+        0
+      ]
+    }
+  ]
+}
