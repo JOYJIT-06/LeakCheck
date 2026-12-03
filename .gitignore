@@ -90,8 +90,12 @@ CLAUDE_HANDOFF_*.txt
 
 # Diagnostic scratch directories and intermediate review evidence
 results/
+figures/
+tables/
 LeakCheck_paper_evidence/
-benchmark_results/physionet_rebuilt/
+benchmark_results/
+figures/
+tables/physionet_rebuilt/
 paper_evidence/
 
 # Private manuscript drafts, papers, and local working files (preserved locally on laptop)
