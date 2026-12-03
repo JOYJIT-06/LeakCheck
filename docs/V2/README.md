@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **V2 Development Status Notice**  
-> This directory documents **LeakCheck V2.0.0-dev**, an ongoing research and development framework for multi-dataset EEG leakage auditing. V2 is maintained on the `v2-dev` development line and is **strictly separate** from the stabilized **LeakCheck v1.1.0** release.
+> This directory documents **LeakCheck V2 (`2.0.0.dev0`)**, an ongoing research and development framework for multi-dataset EEG leakage auditing. V2 is maintained on the `v2-blueprint` development line and is **strictly separate** from the stabilized **LeakCheck v1.1.0** release.
 
 ---
 
