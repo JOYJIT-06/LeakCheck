@@ -11,7 +11,7 @@ from typing import Sequence
 from leakcheck.benchmark import ConfigValidationError, load_benchmark_config, validate_benchmark_config
 from leakcheck.datasets import DEFAULT_REGISTRY, get_compatibility_matrix
 from leakcheck.plugins import DEFAULT_PLUGIN_MANAGER
-from leakcheck.reporting import build_html_report
+from leakcheck.reporting import build_html_report, compare_datasets
 from leakcheck.reproducibility import reconstruct
 
 
@@ -37,6 +37,9 @@ def build_parser() -> argparse.ArgumentParser:
     rp_sub = rp_p.add_subparsers(dest="rp_cmd", required=True)
     rp_build = rp_sub.add_parser("build", help="Build report.html and summary tables")
     rp_build.add_argument("--exp-dir", required=True, help="Experiment directory path")
+    rp_cmp = rp_sub.add_parser("compare", help="Compare multiple EXP* directories via HKSJ meta-analysis")
+    rp_cmp.add_argument("--exp-dirs", nargs="+", required=True, help="List of experiment directories")
+    rp_cmp.add_argument("--out", required=True, help="Output directory for multi-dataset comparison")
 
     # verify
     ver_p = sub.add_parser("verify", help="Cryptographically verify EvidenceLedger hashes for an experiment")
@@ -79,6 +82,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     if args.command == "report" and args.rp_cmd == "build":
         out = build_html_report(Path(args.exp_dir))
         print(f"Report written: {out}")
+        return 0
+    if args.command == "report" and args.rp_cmd == "compare":
+        res = compare_datasets(args.exp_dirs, Path(args.out))
+        print(json.dumps(res, indent=2))
         return 0
 
     if args.command == "verify":

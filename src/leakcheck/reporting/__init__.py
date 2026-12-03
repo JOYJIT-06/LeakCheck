@@ -1,5 +1,6 @@
 """LeakCheck V2 publication-grade reporting, tables, plots, and HTML report."""
 
+from .comparison import compare_datasets
 from .html_report import build_html_report
 from .plots import (
     OKABE_ITO,
@@ -15,6 +16,7 @@ __all__ = [
     "OKABE_ITO",
     "apply_publication_style",
     "build_html_report",
+    "compare_datasets",
     "export_summary_tables",
     "plot_confusion_matrix",
     "plot_forest",

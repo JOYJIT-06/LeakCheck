@@ -11,8 +11,9 @@ import pandas as pd
 import yaml
 
 from leakcheck.datasets.base import SubjectData
+from leakcheck.datasets.compatibility import normalize_leakage_id
 from leakcheck.decoders.classical import build_classical_decoder
-from leakcheck.leakage.mechanisms import p1_csp_on_all
+from leakcheck.leakage.mechanisms import NotApplicable, run_mechanism_pair
 from leakcheck.reproducibility.ledger import EvidenceLedger, sha256_bytes
 from leakcheck.statistics.engine import paired_permutation_test, paired_summary
 from leakcheck.validation.splitters import ValidationEngine
@@ -79,9 +80,11 @@ class BenchmarkRunner:
         """Run benchmark across subjects, checkpointing each subject for crash recovery."""
         designs = list((self.config.get("validation") or {}).get("designs") or [])
         decoders = list((self.config.get("decoders") or {}).get("classical") or [])
+        leakages = [normalize_leakage_id(str(x)) for x in ((self.config.get("controls") or {}).get("leakage_mechanisms") or [])]
         seed = int((self.config.get("validation") or {}).get("seed", 42))
 
         all_rows: list[dict[str, Any]] = []
+        leak_rows: list[dict[str, Any]] = []
         split_records: list[dict[str, Any]] = []
 
         for item in subjects:
@@ -91,6 +94,7 @@ class BenchmarkRunner:
                 if resume and ckpt_file.exists():
                     cached = json.loads(ckpt_file.read_text(encoding="utf-8"))
                     all_rows.extend(cached["rows"])
+                    leak_rows.extend(cached.get("leak_rows", []))
                     split_records.append(cached["split_record"])
                     continue
                 sd = loader()
@@ -102,22 +106,54 @@ class BenchmarkRunner:
                 if resume and ckpt_file.exists():
                     cached = json.loads(ckpt_file.read_text(encoding="utf-8"))
                     all_rows.extend(cached["rows"])
+                    leak_rows.extend(cached.get("leak_rows", []))
                     split_records.append(cached["split_record"])
                     continue
 
             rows = self._eval_subject(sd, designs, decoders, seed)
+            subj_leak_rows: list[dict[str, Any]] = []
+            for mech in leakages:
+                try:
+                    l_res = run_mechanism_pair(mech, sd.X, sd.y, sd.runs, seed=seed)
+                    subj_leak_rows.append({
+                        "dataset_id": sd.dataset_id,
+                        "subject_id": str(sd.subject_id),
+                        "mechanism": mech,
+                        "status": "evaluated",
+                        "clean_acc": float(l_res["clean_acc"]),
+                        "leaky_acc": float(l_res["leaky_acc"]),
+                        "delta_pp": float(l_res["delta_pp"]),
+                    })
+                except NotApplicable as exc:
+                    subj_leak_rows.append({
+                        "dataset_id": sd.dataset_id,
+                        "subject_id": str(sd.subject_id),
+                        "mechanism": mech,
+                        "status": f"not_applicable: {exc}",
+                        "clean_acc": np.nan,
+                        "leaky_acc": np.nan,
+                        "delta_pp": np.nan,
+                    })
+
             split_rec = {
                 "subject_id": str(sd.subject_id),
                 "n_trials": int(len(sd.y)),
                 "designs": designs,
             }
-            ckpt_file.write_text(json.dumps({"rows": rows, "split_record": split_rec}, indent=2), encoding="utf-8")
+            ckpt_file.write_text(
+                json.dumps({"rows": rows, "leak_rows": subj_leak_rows, "split_record": split_rec}, indent=2, default=str),
+                encoding="utf-8",
+            )
             all_rows.extend(rows)
+            leak_rows.extend(subj_leak_rows)
             split_records.append(split_rec)
 
         df = pd.DataFrame(all_rows)
         per_subj_path = self.exp_dir / "per_subject_metrics.csv"
         df.to_csv(per_subj_path, index=False)
+
+        leak_path = self.exp_dir / "leakage_metrics.csv"
+        pd.DataFrame(leak_rows).to_csv(leak_path, index=False)
 
         # Compute summary comparisons against baseline D3_loro if present
         summary_rows: list[dict[str, Any]] = []
@@ -179,6 +215,7 @@ class BenchmarkRunner:
             ("config.yaml", config_yaml_path),
             ("split_manifest.json", split_manifest_path),
             ("per_subject_metrics.csv", per_subj_path),
+            ("leakage_metrics.csv", leak_path),
             ("inflation_summary.csv", infl_path),
             ("statistical_summary.json", stat_path),
             ("warnings.json", warnings_path),
