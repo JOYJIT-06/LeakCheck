@@ -1,20 +1,23 @@
-"""Statistical engine: nonparametric inference, CIs, TOST, and meta-analysis."""
+"""LeakCheck V2 statistical and meta-analysis engine."""
 
-from emi.leakstats import (
+from .engine import (
     bca_ci,
+    binomial_threshold,
     cohens_dz,
     hodges_lehmann,
     holm,
+    paired_permutation_test,
     paired_summary,
+    pool_datasets_hksj,
     random_effects_meta,
     rank_biserial,
     ranking_reversal,
     ranking_reversal_bootstrap,
     required_subjects,
+    summarize_group,
     tost_paired,
     wilcoxon_pratt,
 )
-from emi.summary import binomial_threshold, summarize_group
 
 __all__ = [
     "bca_ci",
@@ -22,7 +25,9 @@ __all__ = [
     "cohens_dz",
     "hodges_lehmann",
     "holm",
+    "paired_permutation_test",
     "paired_summary",
+    "pool_datasets_hksj",
     "random_effects_meta",
     "rank_biserial",
     "ranking_reversal",

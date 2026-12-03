@@ -1,3 +1,11 @@
-"""Reproducibility manager and scientific evidence lineage (Phase 4)."""
+"""LeakCheck V2 reproducibility and evidence-lineage management."""
 
-__all__: list[str] = []
+from .ledger import EvidenceLedger, collect_software_versions, reconstruct, sha256_bytes, sha256_file
+
+__all__ = [
+    "EvidenceLedger",
+    "collect_software_versions",
+    "reconstruct",
+    "sha256_bytes",
+    "sha256_file",
+]

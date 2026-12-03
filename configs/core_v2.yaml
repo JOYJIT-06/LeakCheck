@@ -1,0 +1,45 @@
+experiment_id: "EXP001_CORE_CLASSICAL"
+tier: "core"
+
+dataset:
+  id: "yang2025"
+  paradigm: "2C_left_right"
+  target_fs: 250.0
+  bandpass_hz: [8.0, 30.0]
+
+validation:
+  designs:
+    - "D3_loro"
+    - "D1s_size_matched"
+    - "D1m_matched_k"
+    - "D6_loso_session"
+  seed: 42
+  n_repeats_d1s: 10
+  channel_harmonization: true
+
+decoders:
+  classical:
+    - "csp_lda"
+    - "csp_lr"
+    - "csp_svm"
+    - "fbcsp"
+    - "ts_lr"
+    - "ts_lda"
+  deep_learning: []
+
+controls:
+  leakage_mechanisms:
+    - "P1"
+    - "P2a_ica_global"
+    - "P3"
+    - "P4"
+    - "P5"
+    - "P9"
+  n_null: 100
+  null_types: ["perm", "shift"]
+  per_subject_alpha_test: true
+
+statistics:
+  n_boot: 10000
+  tost_margin_pp: 2.0
+  alpha: 0.05

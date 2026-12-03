@@ -1,23 +1,11 @@
-"""Benchmark execution engine, diagnostics, and configuration validation."""
+"""LeakCheck V2 benchmark configuration validator and resumable runner."""
 
-from emi.diagnostics import (
-    label_sequence_stats,
-    lag1_label_autocorr,
-    numerical_rank_svd,
-    run_decodability,
-    runs_test_p,
-    trial_dependence,
-)
-from emi.pipeline import cfg_no_perm, evaluate_loro_fold_isolated, run_subject
+from .runner import BenchmarkRunner
+from .validator import ConfigValidationError, load_benchmark_config, validate_benchmark_config
 
 __all__ = [
-    "cfg_no_perm",
-    "evaluate_loro_fold_isolated",
-    "label_sequence_stats",
-    "lag1_label_autocorr",
-    "numerical_rank_svd",
-    "run_decodability",
-    "run_subject",
-    "runs_test_p",
-    "trial_dependence",
+    "BenchmarkRunner",
+    "ConfigValidationError",
+    "load_benchmark_config",
+    "validate_benchmark_config",
 ]
