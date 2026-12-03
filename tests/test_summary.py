@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-from emi.summary import binomial_threshold, summarize_group
+from leakcheck._v1_core.summary import binomial_threshold, summarize_group
 
 
 def test_binomial_threshold_is_correct_boundary():

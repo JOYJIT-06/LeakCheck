@@ -2,7 +2,7 @@
 import numpy as np
 import pytest
 
-from emi.cache import (
+from leakcheck._v1_core.cache import (
     CACHE_SCHEMA_VERSION,
     load_cache,
     save_cache,

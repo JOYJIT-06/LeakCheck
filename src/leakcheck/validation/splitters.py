@@ -7,7 +7,7 @@ from typing import Any
 
 import numpy as np
 
-from emi.splitters import (
+from leakcheck._v1_core.splitters import (
     GappedChronologicalSplit,
     SizeMatchedRandomSplit,
     chrono_holdout,

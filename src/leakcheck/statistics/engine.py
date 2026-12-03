@@ -6,7 +6,7 @@ from typing import Any
 
 import numpy as np
 
-from emi.leakstats import (
+from leakcheck._v1_core.leakstats import (
     bca_ci,
     cohens_dz,
     hodges_lehmann,
@@ -20,7 +20,7 @@ from emi.leakstats import (
     tost_paired,
     wilcoxon_pratt,
 )
-from emi.summary import binomial_threshold, summarize_group
+from leakcheck._v1_core.summary import binomial_threshold, summarize_group
 
 
 def paired_permutation_test(

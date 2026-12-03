@@ -1,6 +1,6 @@
 import numpy as np
 
-from emi import splitters as sp
+from leakcheck._v1_core import splitters as sp
 from tests.helpers import make_data
 
 

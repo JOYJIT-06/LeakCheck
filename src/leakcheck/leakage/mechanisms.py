@@ -8,7 +8,7 @@ from typing import Any
 import mne
 import numpy as np
 
-from emi.leakcheck import (
+from leakcheck._v1_core.leakcheck import (
     Ctx,
     NotApplicable,
     audit_subject,
@@ -24,7 +24,7 @@ from emi.leakcheck import (
     p7_aug_all_random,
     p7_aug_train_only,
 )
-from emi.signal_utils import adaptive_reject_mask, trial_artifact_statistic
+from leakcheck._v1_core.signal_utils import adaptive_reject_mask, trial_artifact_statistic
 from leakcheck.preprocessing import PreprocessingConfig, PreprocessingEngine
 
 

@@ -8,8 +8,8 @@ from typing import Any
 import mne
 import numpy as np
 
-from emi.config import Config
-from emi.preprocess import FoldIsolatedPreprocessor, clean_raw
+from leakcheck._v1_core.config import Config
+from leakcheck._v1_core.preprocess import FoldIsolatedPreprocessor, clean_raw
 
 from .provenance import FitScope, PreprocessingProvenanceGraph
 

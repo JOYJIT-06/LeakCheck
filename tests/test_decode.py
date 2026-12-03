@@ -4,9 +4,9 @@ import pytest
 
 pytest.importorskip("mne")
 
-from emi.config import Config  # noqa: E402
-from emi.decode import evaluate  # noqa: E402
-from emi.decoders import DECODERS, get_csp_factory  # noqa: E402
+from leakcheck._v1_core.config import Config  # noqa: E402
+from leakcheck._v1_core.decode import evaluate  # noqa: E402
+from leakcheck._v1_core.decoders import DECODERS, get_csp_factory  # noqa: E402
 
 
 def _synthetic(n_trials=60, n_ch=8, n_times=160, informative=True, seed=0):

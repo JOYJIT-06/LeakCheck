@@ -1,9 +1,0 @@
-Null Model Type,Cross-Validation Scheme,Mean Null Acc (%),Net Optimism Bias (pp),95% Bootstrap CI (pp),False Positive / Detection Rate (%),95% Wilson Score CI (%),Evaluation Role & Interpretation
-Within-Run Permutation,D1m (k-Matched Random),45.09%,-4.91 pp,"[-5.20, -4.63]",0.30%,"[0.17%, 0.43%]",Pessimistic partition bias (below chance)
-Within-Run Permutation,D1s (Size-Matched Random),44.84%,-5.16 pp,"[-5.44, -4.87]",0.13%,"[0.07%, 0.22%]",Pessimistic partition bias (below chance)
-Within-Run Permutation,D3 (LORO Reference),50.03%,+0.03 pp,"[-0.11, +0.15]",2.07%,"[1.70%, 2.42%]",Clean False Positive Rate (conservatively controlled < 5%)
-Within-Run Permutation,P1 (Global CSP Contamination),76.90%,+26.90 pp,"[+25.31, +28.43]",84.57%,"[80.70%, 88.14%]",Leakage Detection Power (high sensitivity)
-Within-Run Circular Shift,D1m (k-Matched Random),44.63%,-5.37 pp,"[-5.72, -5.01]",0.27%,"[0.14%, 0.41%]",Pessimistic partition bias (below chance)
-Within-Run Circular Shift,D1s (Size-Matched Random),44.37%,-5.63 pp,"[-6.00, -5.24]",0.17%,"[0.09%, 0.28%]",Pessimistic partition bias (below chance)
-Within-Run Circular Shift,D3 (LORO Reference),50.17%,+0.17 pp,"[+0.04, +0.31]",2.39%,"[1.94%, 2.88%]",Clean False Positive Rate (conservatively controlled < 5%)
-Within-Run Circular Shift,P1 (Global CSP Contamination),77.66%,+27.66 pp,"[+26.09, +29.26]",86.08%,"[82.47%, 89.42%]",Leakage Detection Power (high sensitivity)

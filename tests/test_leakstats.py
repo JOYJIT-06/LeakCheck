@@ -1,8 +1,8 @@
 import numpy as np
 
-from emi import leakstats as ls
-from emi import nulls as nl
-from emi import diagnostics as dg
+from leakcheck._v1_core import leakstats as ls
+from leakcheck._v1_core import nulls as nl
+from leakcheck._v1_core import diagnostics as dg
 from tests.helpers import make_data
 
 
@@ -126,7 +126,7 @@ def test_trial_dependence_detects_drift():
 
 # ---- v0.3 ---------------------------------------------------------------------------------------
 def test_bca_ci_reports_its_method():
-    from emi.leakstats import bca_ci
+    from leakcheck._v1_core.leakstats import bca_ci
     d = np.array([1.0, 2.0, 0.5, 3.0, 1.5, 2.5, 0.0, 1.0])
     lo, hi, method = bca_ci(d, n_resamples=500, return_method=True)
     assert method in ("BCa", "percentile") and lo < hi
@@ -136,7 +136,7 @@ def test_bca_ci_reports_its_method():
 
 
 def test_hksj_interval_is_never_narrower_than_dl_with_few_datasets():
-    from emi.leakstats import random_effects_meta
+    from leakcheck._v1_core.leakstats import random_effects_meta
     r = random_effects_meta([4.0, 6.5, 5.0], [0.5, 0.6, 0.4], hksj=True)
     assert r["ci_high_hksj"] - r["ci_low_hksj"] >= r["ci_high"] - r["ci_low"]
     assert "ci_low_hksj" not in random_effects_meta([4.0, 6.5, 5.0], [0.5, 0.6, 0.4])
@@ -159,7 +159,7 @@ def test_ranking_reversal_bootstrap_detects_a_swap():
 
 
 def test_run_decodability_has_a_permutation_null_that_sits_below_the_signal():
-    from emi import diagnostics as dg
+    from leakcheck._v1_core import diagnostics as dg
     from tests.helpers import make_data
     X, y, runs, _ = make_data(informative=False, per_run=24, seed=5)
     for r in np.unique(runs):

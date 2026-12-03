@@ -3,8 +3,8 @@ import numpy as np
 import mne
 import pytest
 
-from emi.config import Config, RUN_TAG, EVENT_ID
-from emi.preprocess import filter_run_independent
+from leakcheck._v1_core.config import Config, RUN_TAG, EVENT_ID
+from leakcheck._v1_core.preprocess import filter_run_independent
 
 
 def _create_synthetic_run(sfreq=160.0, n_times=3200, n_ch=8, seed=42):

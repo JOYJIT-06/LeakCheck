@@ -3,8 +3,8 @@ import mne
 import numpy as np
 import pytest
 
-from emi.config import Config, RUN_TAG
-from emi.preprocess import _reject, build_epochs, build_epochs_full, build_epochs_with_runs, clean_raw
+from leakcheck._v1_core.config import Config, RUN_TAG
+from leakcheck._v1_core.preprocess import _reject, build_epochs, build_epochs_full, build_epochs_with_runs, clean_raw
 
 
 def make_synthetic_raw(sfreq=160.0, n_seconds=30.0, n_channels=8):

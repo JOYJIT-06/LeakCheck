@@ -2,9 +2,9 @@
 import numpy as np
 import pytest
 
-from emi import diagnostics as dg
-from emi.signal_utils import ptp_reject_indices
-from emi.simple_csp import SimpleCSP
+from leakcheck._v1_core import diagnostics as dg
+from leakcheck._v1_core.signal_utils import ptp_reject_indices
+from leakcheck._v1_core.simple_csp import SimpleCSP
 from tests.helpers import make_data
 
 

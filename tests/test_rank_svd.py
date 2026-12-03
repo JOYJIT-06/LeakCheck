@@ -1,7 +1,7 @@
 """Unit tests for dimension-aware numerical SVD rank analysis."""
 import numpy as np
 import pytest
-from emi.diagnostics import numerical_rank_svd
+from leakcheck._v1_core.diagnostics import numerical_rank_svd
 
 
 def test_svd_rank_full_rank():

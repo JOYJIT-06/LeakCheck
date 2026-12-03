@@ -2,9 +2,9 @@
 import numpy as np
 import pandas as pd
 
-from emi import leakcheck as lc
-from emi.decoders import ChannelSelector, DECODERS
-from emi.signal_utils import parse_run_lengths, trial_run_ids
+from leakcheck._v1_core import leakcheck as lc
+from leakcheck._v1_core.decoders import ChannelSelector, DECODERS
+from leakcheck._v1_core.signal_utils import parse_run_lengths, trial_run_ids
 from tests.helpers import csp_factory, make_data
 
 

@@ -92,8 +92,8 @@ class PhysioNetDataset(BaseEEGDataset):
                     raws.append(raw)
                 return raws
 
-        from emi.config import Config
-        from emi.data import load_raw_runs as emi_load_raw_runs
+        from leakcheck._v1_core.config import Config
+        from leakcheck._v1_core.data import load_raw_runs as emi_load_raw_runs
 
         cfg = Config(runs=runs, data_path=str(self.data_root) if self.data_root else None)
         return emi_load_raw_runs(subject_id, cfg)

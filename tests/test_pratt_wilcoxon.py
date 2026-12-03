@@ -2,7 +2,7 @@
 import numpy as np
 import pytest
 import scipy.stats as stats
-from emi.leakstats import wilcoxon_pratt, hodges_lehmann
+from leakcheck._v1_core.leakstats import wilcoxon_pratt, hodges_lehmann
 
 
 def test_pratt_no_zeros_no_ties():
@@ -110,7 +110,7 @@ def test_wilcoxon_pratt_large_z_numerical_stability():
     Tests synthetic vectors matching empirical contrast scales (e.g. z = 8.75 and z = 8.86),
     verifying strict positive bounds, finite log-p values, and exact agreement with scipy.stats.norm.sf.
     """
-    from emi.leakstats import wilcoxon_pratt, holm
+    from leakcheck._v1_core.leakstats import wilcoxon_pratt, holm
     import scipy.stats as stats
 
     # 1. Point test on an exact synthetic difference vector yielding z ~ 8.75 - 8.86
@@ -160,7 +160,7 @@ def test_empirical_four_contrasts_v1_1_pratt_reconciliation():
     """
     import os
     import pandas as pd
-    from emi.leakstats import wilcoxon_pratt, holm, rank_biserial, cohens_dz, hodges_lehmann
+    from leakcheck._v1_core.leakstats import wilcoxon_pratt, holm, rank_biserial, cohens_dz, hodges_lehmann
 
     csv_path = os.path.join(os.path.dirname(__file__), "..", "benchmark_results", "physionet_v1_1", "inflation_by_subject.csv")
     if not os.path.exists(csv_path):

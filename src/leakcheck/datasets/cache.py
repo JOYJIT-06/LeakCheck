@@ -9,7 +9,7 @@ from typing import Any
 
 import numpy as np
 
-from emi.cache import CACHE_SCHEMA_VERSION, load_cache, save_cache
+from leakcheck._v1_core.cache import CACHE_SCHEMA_VERSION, load_cache, save_cache
 
 
 def compute_config_fingerprint(config: dict[str, Any]) -> str:

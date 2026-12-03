@@ -14,7 +14,7 @@ import numpy as np
 import scipy
 import sklearn
 
-import emi
+import leakcheck._v1_core as emi
 import leakcheck
 from leakcheck.datasets.compatibility import get_compatibility_matrix_hash
 from leakcheck.decoders.deep_learning import is_torch_available

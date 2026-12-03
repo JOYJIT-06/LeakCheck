@@ -3,7 +3,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from emi import diagnostics as dg
+from leakcheck._v1_core import diagnostics as dg
 
 HERE = Path(__file__).resolve().parents[1] / "docs" / "real_eeg_checks"
 

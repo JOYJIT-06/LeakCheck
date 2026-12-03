@@ -1,9 +1,9 @@
 """Leave-one-run-out basic pipeline. Uses the numpy CSP, so it runs without MNE."""
 import numpy as np
 
-from emi.config import Config
-from emi.decode import evaluate, evaluate_loro
-from emi.simple_csp import numpy_csp_factory
+from leakcheck._v1_core.config import Config
+from leakcheck._v1_core.decode import evaluate, evaluate_loro
+from leakcheck._v1_core.simple_csp import numpy_csp_factory
 
 
 def _data(informative=True, seed=0, n_trials=48, n_ch=8, n_times=160):
@@ -39,7 +39,7 @@ def test_both_nulls_are_reported_and_the_larger_p_is_used():
 
 def test_shift_null_is_degenerate_for_strictly_alternating_labels():
     """Why the audit records label_agreement: with perfectly alternating labels many shifts reproduce the real labels."""
-    from emi.nulls import circular_shift_within_runs, label_agreement
+    from leakcheck._v1_core.nulls import circular_shift_within_runs, label_agreement
     runs = np.repeat([0, 1, 2], 16)
     y = np.tile([0, 1], 24)
     rng = np.random.default_rng(0)

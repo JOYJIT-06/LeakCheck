@@ -2,7 +2,7 @@
 import numpy as np
 
 
-from emi.simple_csp import SimpleCSP, numpy_csp_factory  # noqa: E402,F401
+from leakcheck._v1_core.simple_csp import SimpleCSP, numpy_csp_factory  # noqa: E402,F401
 
 
 def csp_factory(n_components):

@@ -16,7 +16,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 from sklearn.svm import SVC
 
-from emi.decoders import (
+from leakcheck._v1_core.decoders import (
     DECODERS as V1_DECODERS,
     ChannelScaler,
     ChannelSelector,

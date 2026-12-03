@@ -5,8 +5,8 @@ from __future__ import annotations
 import numpy as np
 from sklearn.discriminant_analysis import LinearDiscriminantAnalysis
 
-from emi.decoders import get_csp_factory
-from emi.splitters import loro_splits
+from leakcheck._v1_core.decoders import get_csp_factory
+from leakcheck._v1_core.splitters import loro_splits
 
 
 def make_synthetic_mi_subject(

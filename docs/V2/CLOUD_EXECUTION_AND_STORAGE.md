@@ -13,7 +13,7 @@ EEG datasets across multi-subject motor imagery cohorts can exceed tens or hundr
 ```mermaid
 flowchart TD
     subgraph Local["Local Environment (D:\\my lab\\LeakCheck_remote)"]
-        Repo["Git Repository (v2-blueprint / main)"]
+        Repo["Git Repository (v2 / main)"]
         Tests["Pytest Test Suite (186 tests)"]
         CSV["Benchmark Metrics & CSVs"]
         LocalCache["Small Working Cache (data/cache/)"]
@@ -21,7 +21,7 @@ flowchart TD
 
     subgraph GitHub["Public GitHub (JOYJIT-06/LeakCheck)"]
         GhMain["branch: main (v1.1.0 Release)"]
-        GhV2["branch: v2-blueprint (V2 Multi-Dataset)"]
+        GhV2["branch: v2 (V2 Multi-Dataset)"]
         Tags["git tags: v1.0.0, v1.1.0"]
     end
 
@@ -95,7 +95,7 @@ When executing compute-intensive benchmarks on cohorts exceeding local machine c
 1. Open a new Google Colab session (Standard CPU or T4 GPU).
 2. Clone the development branch:
    ```bash
-   !git clone -b v2-blueprint https://github.com/JOYJIT-06/LeakCheck.git
+   !git clone -b v2 https://github.com/JOYJIT-06/LeakCheck.git
    %cd LeakCheck
    !pip install -e .
    ```

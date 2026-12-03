@@ -23,11 +23,11 @@ from sklearn.covariance import OAS
 from sklearn.discriminant_analysis import LinearDiscriminantAnalysis
 from sklearn.pipeline import Pipeline
 
-from emi.config import Config
-from emi.decoders import ChannelSelector
-from emi.diagnostics import numerical_rank_svd
-from emi.preprocess import FoldIsolatedPreprocessor, clean_raw
-from emi.simple_csp import SimpleCSP
+from leakcheck._v1_core.config import Config
+from leakcheck._v1_core.decoders import ChannelSelector
+from leakcheck._v1_core.diagnostics import numerical_rank_svd
+from leakcheck._v1_core.preprocess import FoldIsolatedPreprocessor, clean_raw
+from leakcheck._v1_core.simple_csp import SimpleCSP
 
 pytestmark = [
     pytest.mark.filterwarnings("ignore:.*standard_1020.*:FutureWarning"),

@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from emi.signal_utils import (
+from leakcheck._v1_core.signal_utils import (
     adaptive_reject_mask,
     band_timecourse,
     detect_bad_channels,

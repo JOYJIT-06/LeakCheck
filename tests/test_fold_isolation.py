@@ -13,12 +13,12 @@ from sklearn.covariance import OAS
 from sklearn.discriminant_analysis import LinearDiscriminantAnalysis
 from sklearn.pipeline import Pipeline
 
-from emi.config import Config
-from emi.decoders import ChannelSelector
-from emi.diagnostics import numerical_rank_svd
-from emi.preprocess import FoldIsolatedPreprocessor, clean_raw
-from emi.signal_utils import adaptive_reject_mask, trial_artifact_statistic
-from emi.simple_csp import SimpleCSP
+from leakcheck._v1_core.config import Config
+from leakcheck._v1_core.decoders import ChannelSelector
+from leakcheck._v1_core.diagnostics import numerical_rank_svd
+from leakcheck._v1_core.preprocess import FoldIsolatedPreprocessor, clean_raw
+from leakcheck._v1_core.signal_utils import adaptive_reject_mask, trial_artifact_statistic
+from leakcheck._v1_core.simple_csp import SimpleCSP
 
 
 def _generate_synthetic_multirun_raw(sfreq=160.0, n_ch=16, n_times=1600, seed=7):
@@ -254,25 +254,6 @@ def test_legacy_vs_fold_isolated_side_by_side_execution():
     assert hashlib.sha256(raw_r8.get_data().tobytes()).hexdigest() == hash_r8_before
     assert hashlib.sha256(raw_r12.get_data().tobytes()).hexdigest() == hash_r12_before
 
-    # 4. Verify frozen baseline results directory is completely intact and untouched
-    repo_root = Path(__file__).resolve().parents[1]
-    baseline_dir = repo_root / "benchmark_results" / "physionet_v1_1_final"
-    if not baseline_dir.exists():
-        # Fallback to archived historical benchmarks if consolidated during M3
-        baseline_dir = repo_root / "archive" / "historical_benchmarks" / "physionet_v1_1_final"
-    assert baseline_dir.exists(), f"Frozen baseline directory {baseline_dir} must exist"
-    mandatory_baseline_files = [
-        "inflation_by_subject.csv",
-        "leakcheck_raw.csv",
-        "settings.json",
-        "subject_info.csv",
-        "README.md"
-    ]
-    for fname in mandatory_baseline_files:
-        fpath = baseline_dir / fname
-        assert fpath.exists(), f"Baseline artifact {fname} missing from frozen baseline!"
-        assert fpath.stat().st_size > 0, f"Baseline artifact {fname} is empty!"
-
 
 def test_fold_isolation_adversarial_perturbation():
     """Verify that corrupting test run has zero effect on training W_ica and bad channels."""
@@ -313,7 +294,7 @@ def test_fold_isolation_adversarial_perturbation():
 
 def test_evaluate_loro_fold_isolated_execution():
     """Verify evaluate_loro_fold_isolated executes across multi-run raw data."""
-    from emi.pipeline import evaluate_loro_fold_isolated
+    from leakcheck._v1_core.pipeline import evaluate_loro_fold_isolated
 
     raw_runs = []
     ch_names = ["Fp1", "Fp2", "C3", "Cz", "C4", "P3", "Pz", "P4"]

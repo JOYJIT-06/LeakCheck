@@ -4,10 +4,10 @@ import pytest
 from sklearn.base import clone
 from sklearn.exceptions import NotFittedError
 
-from emi import splitters as sp
-from emi.decoders import DECODERS, get_csp_factory
-from emi.leakcheck import Ctx, d1m_matched_k, d1s_size_matched, d3_loro, p1_csp_on_all
-from emi.metrics import evaluate_repeats
+from leakcheck._v1_core import splitters as sp
+from leakcheck._v1_core.decoders import DECODERS, get_csp_factory
+from leakcheck._v1_core.leakcheck import Ctx, d1m_matched_k, d1s_size_matched, d3_loro, p1_csp_on_all
+from leakcheck._v1_core.metrics import evaluate_repeats
 
 
 def test_d3_loro_strict_run_isolation():

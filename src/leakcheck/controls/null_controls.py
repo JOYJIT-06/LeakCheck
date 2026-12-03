@@ -6,7 +6,7 @@ from typing import Callable
 
 import numpy as np
 
-from emi.nulls import (
+from leakcheck._v1_core.nulls import (
     circular_shift_within_runs,
     empirical_p,
     label_agreement,
