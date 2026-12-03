@@ -41,6 +41,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dl = ["torch>=2.1"]
+ui = ["gradio>=4.0"]
 dev = ["pytest>=8.0"]
 
 [project.scripts]
