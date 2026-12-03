@@ -1,3 +1,10 @@
-"""Plugin and extension interface contracts (Phase 5)."""
+"""LeakCheck V2 developer extension and plugin SDK."""
 
-__all__: list[str] = []
+from .sdk import DEFAULT_PLUGIN_MANAGER, PLUGIN_CATEGORIES, PluginManager, PluginSpec
+
+__all__ = [
+    "DEFAULT_PLUGIN_MANAGER",
+    "PLUGIN_CATEGORIES",
+    "PluginManager",
+    "PluginSpec",
+]

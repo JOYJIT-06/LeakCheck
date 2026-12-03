@@ -43,6 +43,9 @@ dependencies = [
 dl = ["torch>=2.1"]
 dev = ["pytest>=8.0"]
 
+[project.scripts]
+leakcheck = "leakcheck.cli.main:main"
+
 [project.urls]
 Homepage = "https://github.com/JOYJIT-06/LeakCheck"
 Repository = "https://github.com/JOYJIT-06/LeakCheck.git"

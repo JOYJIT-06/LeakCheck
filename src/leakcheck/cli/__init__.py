@@ -1,3 +1,5 @@
-"""Command-line interface for LeakCheck V2 (Phase 5)."""
+"""LeakCheck V2 CLI entry points."""
 
-__all__: list[str] = []
+from .main import build_parser, main
+
+__all__ = ["build_parser", "main"]
