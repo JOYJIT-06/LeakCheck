@@ -10,8 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
   - Evaluated 34 intact participants across 62 channels comparing Shrinkage CSP-LDA and Riemannian Tangent Space Logistic Regression (`ts_lr`).
-  - Cryptographically sealed results in `benchmark_results//` (`participant_eligibility.csv`, `fold_metrics.csv`, `participant_metrics.csv`, `design_comparisons.csv`, `benchmark_manifest.json`).
-  - Generated publication figures in `figures//` (`paired_accuracy_Multi-Dataset_csp_lda.png`, `paired_accuracy_Multi-Dataset_ts_lr.png`, `inflation_Multi-Dataset.png`).
+  - Cryptographically sealed results in `archive/v2/benchmark_results/openbmi_v2/` (`participant_eligibility.csv`, `fold_metrics.csv`, `participant_metrics.csv`, `design_comparisons.csv`, `benchmark_manifest.json`).
+  - Generated figures in `archive/v2/figures/openbmi_v2/` (`paired_accuracy_openbmi_csp_lda.png`, `paired_accuracy_openbmi_ts_lr.png`, `inflation_openbmi.png`).
 - **Comprehensive Documentation Suite**:
   - Overhauled main `README.md` across 27 structured sections for public GitHub release.
   - Added 10 modular user guides under `docs/` (`installation.md`, `quickstart.md`, `user_guide.md`, `datasets.md`, `benchmark_protocols.md`, `leakage_mechanisms.md`, `statistical_methods.md`, `reproducibility.md`, `troubleshooting.md`, `architecture.md`).

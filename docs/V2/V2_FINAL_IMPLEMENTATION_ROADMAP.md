@@ -19,11 +19,11 @@ flowchart TD
     subgraph V21["V2.1: Dataset Adapter Layer (emi.datasets)"]
         Base["BaseEEGDataset Abstract Interface"]
         Physio["PhysioNet Adapter (64ch, 160Hz)"]
-        Multi-Dataset["Multi-DatasetAdapter (62ch, 250Hz)"]
+        OpenBMI["OpenBMIAdapter (62ch, 250Hz)"]
         Cho["Cho2017 Adapter (64ch, 512Hz)"]
-        Yang["Yang2025 Adapter (64ch, Multi-Day)"]
+        Yang["Yang2025 Adapter (59ch, Multi-Day)"]
         Base --> Physio
-        Base --> Multi-Dataset
+        Base --> OpenBMI
         Base --> Cho
         Base --> Yang
     end

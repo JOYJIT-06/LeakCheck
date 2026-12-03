@@ -13,16 +13,17 @@
 
 | # | Dataset ID | Reference Citation | Cohort ($N$) | Channels | Native $f_s$ | Tasks / Paradigm | Size (Raw) | Status | Adapter / Pipeline |
 |---|---|---|:---:|:---:|:---:|---|:---:|:---:|---|
-| 1 | **PhysioNet EEGMMIDB** | Goldberger et al. (2000), Schalk et al. (2004) | 109 (105 analyzed) | 64 | 160 Hz | Left/Right Fist MI (Runs 3, 7, 11) | ~3 GB | **Full-Cohort Validated** | `emi.datasets` / `scripts/run_physionet_benchmark.py` |
-| 3 | **Cho2017** | Cho et al. (2017), GigaScience | 52 | 64 | 512 Hz | Left/Right Hand MI | ~15 GB | **Implemented & Unit-Tested** | `Cho2017DatasetAdapter` / `tests/test_datasets_adapters.py` |
-| 4 | **BNCI2014-001** | Tangermann et al. (2012), BCI Comp IV 2a | 9 | 22 | 250 Hz | 4-class MI (Left Hand, Right Hand, Feet, Tongue) | ~1.5 GB | **Implemented & Unit-Tested** | `BNCI2014_001_DatasetAdapter` / `tests/test_datasets_adapters.py` |
+| 1 | **PhysioNet EEGMMIDB** | Goldberger et al. (2000), Schalk et al. (2004) | 109 (105 analyzed) | 64 | 160 Hz | Left/Right Fist MI (Runs 4, 8, 12) | ~3 GB | **Full-Cohort Validated** | `leakcheck.datasets` / `scripts/run_benchmark.py` |
+| 2 | **OpenBMI (Lee2019)** | Lee et al. (2019), GigaScience | 54 (Sess 1 $N=34$ pilot) | 62 | 1000 Hz | Left/Right Hand MI (Sess 1 & 2) | ~45 GB | **Sess-1 Pilot in Archive; Full Colab Download Staged** | `archive/v2` / Colab acquisition |
+| 3 | **Cho2017** | Cho et al. (2017), GigaScience | 52 | 64 | 512 Hz | Left/Right Hand MI | ~15 GB | **Colab Download Staged** *(archive stub)* | `Cho2017Adapter` (Phase 1) |
+| 4 | **BNCI2014-001** | Tangermann et al. (2012), BCI Comp IV 2a | 9 | 22 | 250 Hz | 4-class MI (Left Hand, Right Hand, Feet, Tongue) | ~1.5 GB | **Colab Download Staged** *(fix in Phase 1)* | `BNCI2014_001Adapter` (Phase 1) |
 | 5 | **BNCI2014-004** | Leeb et al. (2008), BCI Comp IV 2b | 9 | 3 | 250 Hz | 2-class MI (Left vs Right Hand) across 5 sessions | ~800 MB | **Ingesting / Cloud Staged** | MOABB loader / `registry/schemas/` |
 | 6 | **High-Gamma** | Schirrmeister et al. (2017), Human Brain Mapping | 14 | 128 (44 selected) | 500 Hz | 4-class MI (Right Hand, Left Hand, Both Feet, Rest) | ~12 GB | **Ingesting / Cloud Staged** | MOABB loader / `registry/schemas/` |
 | 7 | **Shin2017A** | Shin et al. (2017), J. Neurosci. Methods | 29 | 30 | 1000 Hz | Simultaneous EEG/NIRS Motor Imagery | ~8 GB | **Ingesting / Cloud Staged** | MOABB loader / `registry/schemas/` |
 | 8 | **Weibo2014** | Faller et al. (2014), PLOS ONE | 10 | 60 | 200 Hz | Compound limb and simple limb MI | ~4 GB | **Registry Protocol** | `registry/schemas/` |
 | 9 | **Grosse-Wentrup2009** | Grosse-Wentrup et al. (2009), IEEE TBME | 10 | 128 | 500 Hz | High-density motor imagery with gamma band focus | ~3 GB | **Registry Protocol** | `registry/schemas/` |
 | 10 | **Zhou2016** | Zhou et al. (2016), Frontiers in Human Neurosci. | 4 | 16 | 250 Hz | Session-to-session variability across weeks | ~1 GB | **Registry Protocol** | `registry/schemas/` |
-| 11 | **Yang2025** | Yang et al. (2025), Scientific Data | 60+ | 64 | 500 Hz | Multi-day motor imagery and cognitive task battery | ~30 GB | **Registry Protocol** | `registry/schemas/` |
+| 11 | **Yang2025 (WBCIC-SHU)** | Yang et al. (2025), Scientific Data (`10.1038/s41597-025-04826-y`) | 51 (2C) / 11 (3C) | 59 EEG | 1000 Hz | 3-session Motor Imagery (2C/3C) | Cloud (Drive) | **Verified in Google Drive (`LeakCheck_V2_Data/yang2025`)** | `Yang2025Adapter` (Phase 1) |
 
 ---
 
@@ -32,12 +33,12 @@
 - **Accession**: PhysioNet `eegmmidb/1.0.0`
 - **License**: Open Data Commons Attribution License (ODC-By) v1.0
 - **Montage**: 64-channel 10–10 system, BCI2000 standard.
-- **Protocol Evaluated**: Left fist vs right fist motor imagery (Runs 3, 7, 11), totaling 45 trials per subject.
-- **Empirical Findings**:
-  - Supervised CSP Spatial Contamination ($P_1$): $+24.50$ pp inflation ($p = 1.48 \times 10^{-18}$, rank biserial $+0.998$).
-  - Size-Matched Random Trial Partitioning ($D_{1s}$): $-2.68$ pp deflation ($p = 5.86 \times 10^{-5}$, rank biserial $-0.452$). Non-stationarity across stationary runs creates noisy inter-run interpolations that impair generalization.
+- **Protocol Evaluated**: Left fist vs right fist motor imagery (Runs 4, 8, 12), totaling 45 trials per subject.
+- **Empirical Findings (`physionet_v1_1_final100`, $N=105$, $N_{\text{null}}=100$)**:
+  - Supervised CSP Spatial Contamination ($P_1$ vs $D_3$): $+22.34$ pp mean / $+22.22$ pp HL ($p = 1.51 \times 10^{-18}$).
+  - Size-Matched Random Trial Partitioning ($D_{1s}$ vs $D_3$): $-5.34$ pp mean / $-5.65$ pp HL ($p = 3.40 \times 10^{-8}$). Non-stationarity across stationary runs impairs generalization when trials are pooled.
 
-### 2.2 Multi-Dataset ($N = 34$)
+### 2.2 OpenBMI Session-1 Pilot ($N = 34$, Archived)
 - **Accession**: NEMAR `nm000338`, GigaScience Open Access
 - **License**: Creative Commons Zero (CC0)
 - **Montage**: 62-channel scalp EEG, standard 10–20 international system.

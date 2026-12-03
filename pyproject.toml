@@ -45,7 +45,7 @@ Repository = "https://github.com/JOYJIT-06/LeakCheck.git"
 
 [tool.setuptools.packages.find]
 where = ["src"]
-include = ["emi*"]
+include = ["emi*", "leakcheck*"]
 exclude = ["*v2*"]
 
 [tool.setuptools.package-data]
