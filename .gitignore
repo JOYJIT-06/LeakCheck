@@ -92,10 +92,22 @@ CLAUDE_HANDOFF_*.txt
 results/
 figures/
 tables/
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+*.tex
 LeakCheck_paper_evidence/
 benchmark_results/
 figures/
-tables/physionet_rebuilt/
+tables/
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+*.texphysionet_rebuilt/
 paper_evidence/
 
 # Private manuscript drafts, papers, and local working files (preserved locally on laptop)
