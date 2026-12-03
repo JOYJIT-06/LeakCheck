@@ -26,7 +26,7 @@ class PreprocessingConfig:
     use_ica: bool = True
     n_ica: int = 15
     bad_channel_z: float = 4.0
-    bad_channel_corr_z: float = -3.0
+    bad_channel_corr_z: float = 3.0
     reject_mode: str = "adaptive"
     reject_uv: float = 150.0
     seed: int = 42
