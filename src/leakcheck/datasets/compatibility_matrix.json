@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0.0",
+  "datasets": {
+    "physionet_eegmmidb": {
+      "display_name": "PhysioNet EEG Motor Movement/Imagery Dataset",
+      "doi": "10.13026/C28G6P",
+      "n_subjects": 109,
+      "n_sessions": 1,
+      "n_channels": 64,
+      "sfreq": 160.0,
+      "eligible_for_mi": true,
+      "quarantined": false,
+      "supported_validations": ["D1", "D2", "D1m", "D1s", "D3", "D4", "D4b", "D5", "D7"],
+      "unsupported_validations": {
+        "D6": "Single-session dataset; Leave-One-Session-Out is not applicable."
+      },
+      "supported_leakages": ["P1", "P2", "P3", "P4", "P5", "P6", "P7", "P8", "P9"],
+      "notes": "V1.1 primary baseline (N=105 valid subjects for L/R MI runs 4, 8, 12)."
+    },
+    "yang2025": {
+      "display_name": "Yang et al. 2025 Longitudinal MI Dataset (WBCIC-SHU)",
+      "doi": "10.1038/s41597-025-04826-y",
+      "n_subjects": 51,
+      "n_sessions": 3,
+      "n_channels": 59,
+      "sfreq": 1000.0,
+      "eligible_for_mi": true,
+      "quarantined": false,
+      "supported_validations": ["D1", "D2", "D1m", "D1s", "D3", "D4", "D4b", "D5", "D6", "D7"],
+      "unsupported_validations": {},
+      "supported_leakages": ["P1", "P2", "P3", "P4", "P5", "P6", "P7", "P8", "P9"],
+      "notes": "2C cohort (N=51, 3 sessions) separated from 3C cohort (N=11)."
+    },
+    "openbmi": {
+      "display_name": "OpenBMI / Lee et al. 2019 MI Dataset",
+      "doi": "10.5524/100542",
+      "n_subjects": 54,
+      "n_sessions": 2,
+      "n_channels": 62,
+      "sfreq": 1000.0,
+      "eligible_for_mi": true,
+      "quarantined": false,
+      "supported_validations": ["D1", "D2", "D1m", "D1s", "D3", "D4", "D4b", "D5", "D6", "D7"],
+      "unsupported_validations": {},
+      "supported_leakages": ["P1", "P2", "P3", "P4", "P5", "P6", "P7", "P8", "P9"],
+      "notes": "D6 requires both Session 1 and Session 2 to be acquired."
+    },
+    "bnci2014_001": {
+      "display_name": "BNCI2014-001 (BCI Competition IV 2a)",
+      "doi": "10.3389/fnins.2012.00055",
+      "n_subjects": 9,
+      "n_sessions": 2,
+      "n_channels": 22,
+      "sfreq": 250.0,
+      "eligible_for_mi": true,
+      "quarantined": false,
+      "supported_validations": ["D1", "D2", "D1m", "D1s", "D3", "D4", "D4b", "D5", "D6", "D7"],
+      "unsupported_validations": {},
+      "supported_leakages": ["P1", "P2", "P3", "P4", "P5", "P6", "P7", "P8", "P9"],
+      "notes": "22 EEG + 3 EOG channels; supports binary (L vs R) or 4-class filtering."
+    },
+    "bnci2014_004": {
+      "display_name": "BNCI2014-004 (BCI Competition IV 2b)",
+      "doi": "10.1109/TNSRE.2007.906956",
+      "n_subjects": 9,
+      "n_sessions": 5,
+      "n_channels": 3,
+      "sfreq": 250.0,
+      "eligible_for_mi": true,
+      "quarantined": false,
+      "supported_validations": ["D1", "D2", "D1m", "D1s", "D3", "D4", "D4b", "D5", "D6", "D7"],
+      "unsupported_validations": {},
+      "supported_leakages": ["P1", "P2", "P3", "P4", "P5", "P6", "P7", "P8", "P9"],
+      "notes": "3 bipolar EEG channels (C3, Cz, C4) + 3 EOG channels across 5 sessions."
+    },
+    "cho2017": {
+      "display_name": "Cho et al. 2017 Motor Imagery Dataset",
+      "doi": "10.5524/100295",
+      "n_subjects": 52,
+      "n_sessions": 1,
+      "n_channels": 64,
+      "sfreq": 512.0,
+      "eligible_for_mi": true,
+      "quarantined": false,
+      "supported_validations": ["D1", "D2", "D1m", "D1s", "D3", "D4", "D4b", "D5", "D7"],
+      "unsupported_validations": {
+        "D6": "Single-session dataset; Leave-One-Session-Out is not applicable."
+      },
+      "supported_leakages": ["P1", "P2", "P3", "P4", "P5", "P6", "P7", "P8", "P9"],
+      "notes": "High-channel (64 ch) single-session L/R MI."
+    },
+    "high_gamma": {
+      "display_name": "High-Gamma Dataset (Schirrmeister et al. 2017)",
+      "doi": "10.1002/hbm.23730",
+      "n_subjects": 14,
+      "n_sessions": 1,
+      "n_channels": 128,
+      "sfreq": 500.0,
+      "eligible_for_mi": true,
+      "quarantined": false,
+      "supported_validations": ["D1", "D2", "D1m", "D1s", "D3", "D4", "D4b", "D5", "D7"],
+      "unsupported_validations": {
+        "D6": "Single-session dataset; Leave-One-Session-Out is not applicable."
+      },
+      "supported_leakages": ["P1", "P2", "P3", "P4", "P5", "P6", "P7", "P8", "P9"],
+      "notes": "128-channel 4-class motor imagery."
+    },
+    "castillos2023_cvep": {
+      "display_name": "Castillos et al. 2023 c-VEP Dataset (Secondary)",
+      "doi": "10.1016/j.neuroimage.2023.120440",
+      "n_subjects": 12,
+      "n_sessions": 1,
+      "n_channels": 32,
+      "sfreq": 500.0,
+      "eligible_for_mi": false,
+      "quarantined": false,
+      "supported_validations": [],
+      "unsupported_validations": {
+        "MI": "c-VEP paradigm; blocked from Motor Imagery benchmarks."
+      },
+      "supported_leakages": [],
+      "notes": "Moved from mislabeled Cho2017 folder to secondary/castillos2023_cvep/."
+    },
+    "bouchard2013_ecog_mixed": {
+      "display_name": "Mixed ECoG / c-VEP Quarantine Cohort",
+      "doi": "quarantined",
+      "n_subjects": 0,
+      "n_sessions": 0,
+      "n_channels": 0,
+      "sfreq": 0.0,
+      "eligible_for_mi": false,
+      "quarantined": true,
+      "supported_validations": [],
+      "unsupported_validations": {
+        "ALL": "Quarantined mixed ECoG/c-VEP provenance; blocked from all MI benchmarks."
+      },
+      "supported_leakages": [],
+      "notes": "Isolated in _quarantine_ecog/bouchard2013_ecog_mixed/ without deletion."
+    }
+  }
+}
