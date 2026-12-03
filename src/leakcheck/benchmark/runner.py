@@ -84,13 +84,26 @@ class BenchmarkRunner:
         all_rows: list[dict[str, Any]] = []
         split_records: list[dict[str, Any]] = []
 
-        for sd in subjects:
-            ckpt_file = self.ckpt_dir / f"sub-{sd.subject_id}.json"
-            if resume and ckpt_file.exists():
-                cached = json.loads(ckpt_file.read_text(encoding="utf-8"))
-                all_rows.extend(cached["rows"])
-                split_records.append(cached["split_record"])
-                continue
+        for item in subjects:
+            if isinstance(item, tuple) and len(item) == 2 and callable(item[1]):
+                sid, loader = item
+                ckpt_file = self.ckpt_dir / f"sub-{sid}.json"
+                if resume and ckpt_file.exists():
+                    cached = json.loads(ckpt_file.read_text(encoding="utf-8"))
+                    all_rows.extend(cached["rows"])
+                    split_records.append(cached["split_record"])
+                    continue
+                sd = loader()
+                if sd is None:
+                    continue
+            else:
+                sd = item
+                ckpt_file = self.ckpt_dir / f"sub-{sd.subject_id}.json"
+                if resume and ckpt_file.exists():
+                    cached = json.loads(ckpt_file.read_text(encoding="utf-8"))
+                    all_rows.extend(cached["rows"])
+                    split_records.append(cached["split_record"])
+                    continue
 
             rows = self._eval_subject(sd, designs, decoders, seed)
             split_rec = {

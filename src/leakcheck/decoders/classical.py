@@ -81,17 +81,21 @@ class AIRMTangentSpaceTransformer(BaseEstimator, TransformerMixin):
         self.max_iter = max_iter
         self.tol = tol
 
+    @staticmethod
+    def _batched_spd_log(mats: np.ndarray, floor: float = 1e-8) -> np.ndarray:
+        sym = 0.5 * (mats + mats.swapaxes(-1, -2))
+        evals, evecs = np.linalg.eigh(sym)
+        evals = np.maximum(evals, floor)
+        return np.einsum("nij,nj,nkj->nik", evecs, np.log(evals), evecs)
+
     def fit(self, X: np.ndarray, y: np.ndarray | None = None) -> "AIRMTangentSpaceTransformer":
-        # Initialize at normalized Euclidean mean, then run Karcher/Frechet mean iterations.
-        ref = np.mean(X, axis=0)
+        X_arr = np.asarray(X, dtype=np.float64)
+        ref = np.mean(X_arr, axis=0)
         ref = 0.5 * (ref + ref.T)
         for _ in range(self.max_iter):
             ref_sqrt, ref_inv_sqrt = _spd_sqrt_and_inv_sqrt(ref)
-            tangent_sum = np.zeros_like(ref)
-            for c in X:
-                whitened = ref_inv_sqrt @ c @ ref_inv_sqrt
-                tangent_sum += _spd_log(whitened)
-            tangent_mean = tangent_sum / float(len(X))
+            whitened = ref_inv_sqrt @ X_arr @ ref_inv_sqrt
+            tangent_mean = self._batched_spd_log(whitened).mean(axis=0)
             norm = float(np.linalg.norm(tangent_mean, ord="fro"))
             ref = ref_sqrt @ _spd_exp(tangent_mean) @ ref_sqrt
             ref = 0.5 * (ref + ref.T)
@@ -102,18 +106,15 @@ class AIRMTangentSpaceTransformer(BaseEstimator, TransformerMixin):
         return self
 
     def transform(self, X: np.ndarray) -> np.ndarray:
-        _, n_ch, _ = X.shape
+        X_arr = np.asarray(X, dtype=np.float64)
+        _, n_ch, _ = X_arr.shape
         idx = np.triu_indices(n_ch)
         off_mask = ~np.eye(n_ch, dtype=bool)[idx]
-        sqrt2 = np.sqrt(2.0)
-        feats = []
-        for c in X:
-            s = self.ref_inv_sqrt_ @ c @ self.ref_inv_sqrt_
-            log_s = _spd_log(s)
-            vec = log_s[idx].copy()
-            vec[off_mask] *= sqrt2
-            feats.append(vec)
-        return np.stack(feats, axis=0)
+        s = self.ref_inv_sqrt_ @ X_arr @ self.ref_inv_sqrt_
+        log_s = self._batched_spd_log(s)
+        vecs = log_s[:, idx[0], idx[1]].copy()
+        vecs[:, off_mask] *= np.sqrt(2.0)
+        return vecs
 
 
 class FilterBankCSPTransformer(BaseEstimator, TransformerMixin):
