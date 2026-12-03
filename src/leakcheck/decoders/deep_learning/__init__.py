@@ -1,7 +1,12 @@
-"""Optional PyTorch deep learning decoders (EEGNet, DeepConvNet, ShallowConvNet, FBCNet).
+"""Optional PyTorch deep-learning decoders for LeakCheck V2 ([dl] extra)."""
 
-Implemented in Phase 3 behind the optional `[dl]` extra so core LeakCheck runs
-cleanly without PyTorch installed.
-"""
+from .models import DL_DECODERS, build_dl_model, is_torch_available, require_torch
+from .trainer import TorchEEGClassifier
 
-__all__: list[str] = []
+__all__ = [
+    "DL_DECODERS",
+    "TorchEEGClassifier",
+    "build_dl_model",
+    "is_torch_available",
+    "require_torch",
+]
