@@ -1,0 +1,42 @@
+experiment_id: "EXP002_EXTENDED_DL_GPU"
+tier: "extended"
+
+dataset:
+  id: "openbmi"
+  paradigm: "2C_left_right"
+  target_fs: 250.0
+  bandpass_hz: [4.0, 40.0]
+
+validation:
+  designs:
+    - "D3_loro"
+    - "D1s_size_matched"
+    - "D6_loso_session"
+  seed: 42
+  n_repeats_d1s: 5
+  channel_harmonization: true
+
+decoders:
+  classical:
+    - "csp_lda"
+    - "ts_lr"
+  deep_learning:
+    - "eegnet"
+    - "shallow"
+    - "deep"
+    - "fbcnet"
+
+controls:
+  leakage_mechanisms:
+    - "P1"
+    - "P3"
+    - "P6"
+    - "P7"
+  n_null: 20
+  null_types: ["perm"]
+  per_subject_alpha_test: true
+
+statistics:
+  n_boot: 2000
+  tost_margin_pp: 2.0
+  alpha: 0.05
